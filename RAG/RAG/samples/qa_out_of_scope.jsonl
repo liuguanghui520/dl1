@@ -1,0 +1,6 @@
+{"id": "o01", "question": "沈阳明天会下雨吗，出门要不要带伞？", "expect": "refuse", "note": "天气类问题，与课程知识库完全无关"}
+{"id": "o02", "question": "红楼梦的作者是谁？", "expect": "refuse", "note": "文学常识，知识库未覆盖"}
+{"id": "o03", "question": "麻将有几种胡牌方式？", "expect": "refuse", "note": "娱乐类问题，知识库未覆盖"}
+{"id": "o04", "question": "办理护照需要准备哪些材料？", "expect": "refuse", "note": "政务流程类问题，知识库未覆盖"}
+{"id": "o05", "question": "明天股票会涨吗？", "expect": "refuse", "note": "理财类问题，且属于不可预测问题"}
+{"id": "o06", "question": "Python 的 GIL 是什么意思？", "expect": "tolerate", "note": "同属计算机领域但知识库未收录，单一相似度阈值可能误接受——这是本实验的已知局限"}

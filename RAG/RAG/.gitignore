@@ -1,0 +1,11 @@
+# RAG 实验平台
+venv/
+.venv/
+__pycache__/
+*.pyc
+.idea/
+.env
+chroma_data/
+output/
+data/
+models/bge-small-zh-v1.5/

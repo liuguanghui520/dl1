@@ -1,0 +1,12 @@
+# Local Python environments, secrets and IDE settings
+.venv/
+__pycache__/
+*.py[cod]
+.env
+.idea/
+
+# YOLO rebuilds its label caches on demand.
+*.cache
+
+# The extracted CIFAR-10 batches are already included for offline use.
+/图像分类/图像分类/cifar-10-python.tar.gz

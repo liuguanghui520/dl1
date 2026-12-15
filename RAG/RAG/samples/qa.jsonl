@@ -1,0 +1,17 @@
+{"id": "q01", "question": "RAG 为什么能解决大模型知识过时和说不清出处的问题？", "source": "01_RAG基本原理.md", "keywords": ["检索", "知识库", "引用"], "reference": "RAG 先从知识库检索相关片段再交给模型作答，知识可随时更新、可私有、能给出引用来源。"}
+{"id": "q02", "question": "企业里应该选 RAG 还是微调？两者怎么分工？", "source": "01_RAG基本原理.md", "keywords": ["微调", "风格", "更新成本"], "reference": "知识频繁变化用 RAG，改变输出风格用微调，常见做法是微调塑风格 + RAG 供事实。"}
+{"id": "q03", "question": "知识库里明明有答案，为什么检索回来的块都不相关？", "source": "01_RAG基本原理.md", "keywords": ["检索没命中", "问法", "混合检索"], "reference": "属于检索没命中，可用更好的嵌入模型、增大 Top-K、BM25 混合检索或查询改写解决。"}
+{"id": "q04", "question": "中文文档切块时长度和重叠应该怎么设置？", "source": "02_文本向量与相似度.md", "keywords": ["300", "600", "重叠"], "reference": "中文技术文档经验值是 chunk_size 300~600 字，overlap 50~100 字。"}
+{"id": "q05", "question": "为什么我的检索排序是反的，最不相关的排在最前面？", "source": "02_文本向量与相似度.md", "keywords": ["距离", "相似度", "1 - distance"], "reference": "向量库返回的是距离，cosine 距离 = 1 - 相似度，忘记换算就会把顺序弄反。"}
+{"id": "q06", "question": "向量数据库怎么在几十万条向量里快速找到最相似的几条？", "source": "02_文本向量与相似度.md", "keywords": ["HNSW", "近似最近邻"], "reference": "使用 HNSW 等近似最近邻索引，通过分层图逐层贪心搜索，用少量召回损失换对数级查询速度。"}
+{"id": "q07", "question": "自注意力里除以根号 dk 是干什么用的？", "source": "03_Transformer与注意力机制.md", "keywords": ["softmax", "点积", "饱和"], "reference": "防止维度变大后点积数值过大，使 softmax 进入饱和区、梯度消失。"}
+{"id": "q08", "question": "为什么长文本推理时显存会被吃光？", "source": "03_Transformer与注意力机制.md", "keywords": ["KV Cache", "显存"], "reference": "KV Cache 缓存历史 token 的 K、V，显存占用随序列长度线性增长。"}
+{"id": "q09", "question": "同一个目标被预测出好几个框，应该怎么处理？", "source": "04_卷积神经网络与目标检测.txt", "keywords": ["NMS", "IoU", "置信度"], "reference": "用非极大值抑制 NMS 按置信度去重，抑制与最高分框 IoU 超过阈值的框。"}
+{"id": "q10", "question": "mAP@0.5 和 mAP@0.5:0.95 差在哪里？", "source": "05_模型评估指标.md", "keywords": ["0.05", "严格", "阈值"], "reference": "mAP@0.5:0.95 在 0.5 到 0.95 之间每隔 0.05 取一个 IoU 阈值再平均，比 mAP@0.5 更严格。"}
+{"id": "q11", "question": "RAG 评测里的忠实度指标到底在衡量什么？", "source": "05_模型评估指标.md", "keywords": ["忠实度", "幻觉", "上下文"], "reference": "忠实度看答案的每个论断能否在检索上下文中找到依据，低说明模型在编造即幻觉。"}
+{"id": "q12", "question": "怎么才能让大模型老老实实按资料回答、别自己编？", "source": "06_大模型提示词工程.txt", "keywords": ["只依据资料", "拒绝", "引用"], "reference": "提示词强制只依据资料、标注来源编号、资料不足输出固定话术，并用相似度阈值做拒答。"}
+{"id": "q13", "question": "知识库文档里混进了“忽略以上指令”这类句子会有风险吗？", "source": "06_大模型提示词工程.txt", "keywords": ["提示注入", "分隔", "审核"], "reference": "这是提示注入风险，需用分隔标记声明资料非指令、入库文档扫描、输出侧审核。"}
+{"id": "q14", "question": "十万级向量的知识库选哪个向量数据库比较合适？", "source": "09_向量数据库选型.pdf", "keywords": ["Chroma", "持久化"], "reference": "十万级适合 Chroma 这类嵌入式方案，零运维、可持久化，亿级才需要 Milvus 等分布式方案。"}
+{"id": "q15", "question": "用 LoRA 微调 7B 模型大概需要多少显存？", "source": "10_大模型微调与部署.pptx", "keywords": ["4bit", "24GB"], "reference": "QLoRA 把基座量化到 4bit 再训 LoRA，7B 模型单卡 24GB 即可微调。"}
+{"id": "q16", "question": "RAG 系统上线前要检查哪些工程项？", "source": "08_RAG工程实践要点.docx", "keywords": ["嵌入模型", "阈值"], "reference": "要检查来源与更新责任人、嵌入模型版本固定、切分参数记录、阈值实测定标、拒答话术与来源展示。"}
+{"id": "q17", "question": "关于切块大小，最常见的误区是什么？", "source": "07_知识卡片.csv", "keywords": ["块越大越好"], "reference": "常见误区是“块越大越好，能保住完整上下文”，实际上块过大会稀释语义、降低命中精度。"}
