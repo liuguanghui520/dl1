@@ -42,8 +42,8 @@ def create_environment(project: Path) -> Path:
         if not cfg.is_file() or env.resolve().parent != project.resolve():
             raise SystemExit(f"无法确认 {env} 是本项目的虚拟环境，请检查目录。")
         # 即使 python.exe 可以启动，移动后的 pip.exe 仍可能指向旧项目。
-        command = next((s for s in cfg.read_text(encoding="utf-8").splitlines()
-                        if s.startswith("command = ")), "")
+        lines = cfg.read_text(encoding="utf-8").splitlines()
+        command = next((line for line in lines if line.startswith("command = ")), "")
         moved = command and str(env).casefold() not in command.casefold()
         if not moved and python.is_file():
             check = subprocess.run(
@@ -58,8 +58,10 @@ def create_environment(project: Path) -> Path:
     if env.exists():
         # 保留旧环境，避免覆盖用户额外安装的包和脚本。
         backup = project / ".venv.previous"
-        if backup.exists():
-            raise SystemExit(f"已存在 {backup}，请先给旧备份改名。")
+        number = 1
+        while backup.exists():
+            backup = project / f".venv.previous.{number}"
+            number += 1
         env.rename(backup)
         print(f"旧环境已保留在 {backup}", flush=True)
     subprocess.run([*base, "-m", "venv", env], check=True)
