@@ -13,11 +13,33 @@
 
 ## 完成期限
 
-六份作业须在 **2026 年 12 月 30 日 00:00 前**完成（北京时间）。[交付排期](docs/coordination/PROGRESS.md)将 12 月 27 日定为六份初稿齐备日，12 月 29 日 20:00 为终稿交付目标。P02 等待用户通知。
+六份作业须在 **2026 年 12 月 30 日 00:00 前**完成（北京时间）。[交付排期](docs/coordination/PROGRESS.md)将 12 月 27 日定为六份初稿齐备日，12 月 29 日 20:00 为终稿交付目标。[P02 非 Qt 自检](docs/coordination/P02.md)已通过，下一阶段为 P03。
 
 ## 当前作业范围
 
 按 [M002 任务登记](docs/coordination/TASKS.md)执行。六次作业均免做 Qt 相关内容。拓展优先做两条。第 1 次无独立拓展，第 2 次选唯一的加分题，第 3 至 6 次各选两条。原题和教学工程保留原貌。
+
+## 非 Qt 运行和测试
+
+在仓库根目录用 Windows x64、Python 3.11 和 PowerShell 运行。脚本直接执行，无需构建。已有本项目环境时跳过创建步骤。全新环境可先用以下命令安装 uv 0.14.0 和依赖。首次准备需要联网，后续自检与单元测试离线运行。
+
+```powershell
+py -3.11 -m pip install uv==0.14.0
+py -3.11 -m uv venv --python 3.11 .venv
+py -3.11 -m uv pip install --python .venv/Scripts/python.exe pip setuptools -r requirements-p02.txt -c constraints-p02-win311.txt
+.\.venv\Scripts\python.exe -X utf8 -m pip check
+.\.venv\Scripts\python.exe -X utf8 -m unittest discover -s tests -v
+```
+
+完整自检还需要 MNIST、本地中文嵌入模型和课程原包。将 `$rsod` 设为课程提供的 `rsod-original.zip` 路径。只检查一份时可单独准备对应资源，运行时加 `--hw HW03` 等参数。数据工具只补缺件，遇到校验冲突会停止。
+
+```powershell
+$rsod = '.\rsod-original.zip'
+.\.venv\Scripts\python.exe -X utf8 tools\prepare_p02_data.py --mnist --bge --rsod-zip $rsod
+.\.venv\Scripts\python.exe -X utf8 -u -m tools.check_p02
+```
+
+标准安装可用 CPU。[P02 检查记录](docs/coordination/P02.md)列出 CUDA 版安装方法、输入来源和结果。复核显卡时加 `--require-cuda`，设备不可用会以非零退出码结束。请勿用根目录 `setup_env.py` 安装本次环境，该脚本含已取消的 Qt 流程。
 
 ## 协作入口
 

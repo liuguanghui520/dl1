@@ -15,3 +15,9 @@ __pycache__/
 # Local chat routing, raw receipts and private course submissions.
 /.coordination-local/
 /assignments/HW*/private/
+
+# P02 local datasets, model weights and runtime state.
+/assignments/HW01/data/
+/YOLO训练平台/YOLO训练平台/data/raw/
+/RAG/RAG/models/
+/RAG/RAG/chroma_data/

@@ -1,0 +1,72 @@
+No broken requirements found.
+test_accepts_only_finite_unit_bge_vector (test_check_p02.CheckTests.test_accepts_only_finite_unit_bge_vector) ... ok
+test_import_failure_returns_nonzero_and_does_not_claim_success (test_check_p02.CheckTests.test_import_failure_returns_nonzero_and_does_not_claim_success) ... ok
+test_rejects_loaded_qt_bindings (test_check_p02.CheckTests.test_rejects_loaded_qt_bindings) ... ok
+test_rejects_partial_course_rsod_archive (test_check_p02.CheckTests.test_rejects_partial_course_rsod_archive) ... ok
+test_selected_job_passes_without_original_env_marker (test_check_p02.CheckTests.test_selected_job_passes_without_original_env_marker) ... ok
+test_cifar_rejects_altered_batch (test_p02_inputs.InputChecks.test_cifar_rejects_altered_batch) ... ok
+test_mnist_checks_count_dimensions_and_length (test_p02_inputs.InputChecks.test_mnist_checks_count_dimensions_and_length) ... ok
+test_news_requires_600_valid_rows (test_p02_inputs.InputChecks.test_news_requires_600_valid_rows) ... ok
+test_processed_assets_do_not_replace_raw_inputs (test_p02_inputs.InputChecks.test_processed_assets_do_not_replace_raw_inputs) ... ok
+test_rag_checks_source_coverage_and_expected_question_counts (test_p02_inputs.InputChecks.test_rag_checks_source_coverage_and_expected_question_counts) ... ok
+test_required_inputs_reject_empty_root (test_p02_inputs.InputChecks.test_required_inputs_reject_empty_root) ... ok
+test_rsod_allows_unlabeled_images_and_rejects_bad_xml (test_p02_inputs.InputChecks.test_rsod_allows_unlabeled_images_and_rejects_bad_xml) ... ok
+test_rsod_rejects_non_image_and_missing_objects (test_p02_inputs.InputChecks.test_rsod_rejects_non_image_and_missing_objects) ... ok
+test_bge_verifies_before_installing_and_skips_present_files (test_prepare_p02_data.PrepareDataTests.test_bge_verifies_before_installing_and_skips_present_files) ... ok
+test_existing_conflict_stops_before_any_download (test_prepare_p02_data.PrepareDataTests.test_existing_conflict_stops_before_any_download) ... ok
+test_mnist_downloads_only_gzip_on_fresh_checkout (test_prepare_p02_data.PrepareDataTests.test_mnist_downloads_only_gzip_on_fresh_checkout) ... ok
+test_mnist_reuses_verified_gzip_and_then_only_checks (test_prepare_p02_data.PrepareDataTests.test_mnist_reuses_verified_gzip_and_then_only_checks) ... ok
+test_no_options_print_help_without_writing (test_prepare_p02_data.PrepareDataTests.test_no_options_print_help_without_writing) ... ok
+test_rejects_insecure_redirect (test_prepare_p02_data.PrepareDataTests.test_rejects_insecure_redirect) ... ok
+test_rsod_can_resume_after_partial_write (test_prepare_p02_data.PrepareDataTests.test_rsod_can_resume_after_partial_write) ... ok
+test_rsod_flattens_pairs_and_preserves_changed_files (test_prepare_p02_data.PrepareDataTests.test_rsod_flattens_pairs_and_preserves_changed_files) ... ok
+test_rsod_preserves_image_created_after_initial_check (test_prepare_p02_data.PrepareDataTests.test_rsod_preserves_image_created_after_initial_check) ... ok
+test_rsod_rejects_traversal_or_unpaired_members_before_writing (test_prepare_p02_data.PrepareDataTests.test_rsod_rejects_traversal_or_unpaired_members_before_writing) ... ok
+test_rsod_requires_exact_archive_digest (test_prepare_p02_data.PrepareDataTests.test_rsod_requires_exact_archive_digest) ... ok
+
+----------------------------------------------------------------------
+Ran 24 tests in 1.266s
+
+OK
+2026-12-19T17:45:12.2717516+08:00
+P02 · 非 Qt 环境检查 · Python 3.11.18
+[device]
+  设备: {"device": "cpu", "name": "CPU", "cuda": null, "matmul": true, "nms": true}
+PASS device
+[HW01]
+  依赖: {"numpy": "2.4.6", "torch": "2.15.0", "torchvision": "0.29.2", "matplotlib": "3.11.2"}
+  MNIST: {"train": 60000, "test": 10000, "files": 4}
+PASS HW01
+[HW02]
+  依赖: {"numpy": "2.4.6", "threadpoolctl": "3.8.0"}
+  基础计算: "float64 矩阵运算和 time.time 可用；本项不运行作业计时"
+PASS HW02
+[HW03]
+  依赖: {"torch": "2.15.0", "torchvision": "0.29.2", "numpy": "2.4.6", "matplotlib": "3.11.2", "scikit-learn": "1.9.1", "Pillow": "13.0.0", "PyYAML": "6.0.4"}
+  CIFAR-10: {"train": 50000, "test": 10000, "files": 7, "md5_files": 7}
+  smallcnn: {"parameters": 268650, "output": [2, 10]}
+  resnet18: {"parameters": 11173962, "output": [2, 10]}
+PASS HW03
+[HW04]
+  依赖: {"torch": "2.15.0", "ultralytics": "8.4.249", "opencv-python": "5.1.0.95", "numpy": "2.4.6", "PyYAML": "6.0.4"}
+  已有划分及权重: {"data_yaml": true, "yolo11n": true, "rsod_best": true, "train": {"images": 749, "labels": 749, "matched": 749}, "val": {"images": 94, "labels": 94, "matched": 94}, "test": {"images": 93, "labels": 93, "matched": 93}}
+  RSOD 原档: {"images": 936, "xml": 936, "matched": 936, "unlabeled": 0}
+  工程目录: {"raw": true, "processed": true, "runs": true, "weights": true}
+PASS HW04
+[HW05]
+  依赖: {"torch": "2.15.0", "jieba": "0.42.1", "numpy": "2.4.6", "scikit-learn": "1.9.1", "matplotlib": "3.11.2", "gensim": "4.4.0"}
+  新闻语料: {"records": 600, "classes": 5, "unique_texts": 574, "counts": {"体育": 120, "娱乐": 121, "科技": 120, "社会": 124, "财经": 115}}
+  TextCNN: [2, 5]
+  词向量接口: "Word2Vec"
+PASS HW05
+[HW06]
+  依赖: {"torch": "2.15.0", "numpy": "2.4.6", "requests": "2.34.2", "python-dotenv": "1.2.4", "tqdm": "4.70.2", "chromadb": "1.5.9", "sentence-transformers": "6.0.1", "pypdf": "6.19.0", "python-docx": "1.2.0", "openpyxl": "3.1.5", "python-pptx": "1.0.2", "beautifulsoup4": "4.15.0", "lxml": "6.1.3", "chardet": "7.6.0", "matplotlib": "3.11.2", "reportlab": "5.1.3", "rank-bm25": "0.2.2"}
+  评测资源: {"documents": 10, "questions": 17, "out_of_scope": 6, "refuse": 5, "tolerate": 1}
+  生成配置: {"any_key": false, "mode": "offline", "requests": 0}
+  真实编码: {"backend": "bge", "shape": [1, 512], "normalized": true}
+  隔离副本: {"missing_config": "hash", "restored": "bge", "both_encoded": true}
+  Chroma: "目录可写，隔离内存库单向量读写通过"
+PASS HW06
+P02_PASS (non-Qt)
+Exit code: 0
+Elapsed seconds: 160.5

@@ -13,6 +13,13 @@
 - 保留原题、教学工程布局和原始数据。按需新建目录。新增可执行代码时补充可复现的运行方法与测试，遵循现有工程的布局。
 - 文档使用 UTF-8、仓库相对路径和清晰的分节标题。嵌套列表缩进两格。
 
+## 环境与验证
+
+- 按 [README](README.md) 在根目录创建 Python 3.11 的 `.venv`。依赖使用 `requirements-p02.txt` 和 Windows 版本约束。脚本直接运行，无构建步骤。
+- `.\.venv\Scripts\python.exe -X utf8 -m unittest discover -s tests -v` 运行离线测试。安装后用 `.\.venv\Scripts\python.exe -X utf8 -m pip check` 核对依赖。
+- 数据准备和 GPU 版本见 [P02 记录](docs/coordination/P02.md)。运行 `.\.venv\Scripts\python.exe -X utf8 -u -m tools.check_p02`。可加 `--hw HW04` 等选项单独核查。要求显卡时附加 `--require-cuda`。
+- 先为修复补充失败用例，再验证修复。测试放在 `tests/`。原档、模型、隔离库、缓存及本地配置不提交。
+
 ## 提交检查
 
 从仓库根目录运行 `Get-ChildItem -Force` 和 `git status --short --branch`。仅按清单暂存，核对 `git diff --cached --name-status`、`git diff --cached --check` 及实际差异，排除个人信息、会话记录和不属于本次任务的改动。遵循[版本记录](docs/coordination/VERSIONS.md)中的编号和远端核验步骤。

@@ -1,0 +1,10 @@
+# Python 3.11, Windows. Reuse the four course dependency lists without Qt.
+-r 图像分类/图像分类/requirements.txt
+-r YOLO训练平台/YOLO训练平台/requirements.txt
+-r 中文文本分析/中文文本分析/requirements.txt
+-r RAG/RAG/requirements.txt
+
+# HW05 Word2Vec, HW06 lexical retrieval and environment validation.
+gensim==4.4.0
+rank-bm25==0.2.2
+packaging>=24
