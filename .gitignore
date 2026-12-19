@@ -11,3 +11,7 @@ __pycache__/
 
 # The extracted CIFAR-10 batches are already included for offline use.
 /图像分类/图像分类/cifar-10-python.tar.gz
+
+# Local chat routing, raw receipts and private course submissions.
+/.coordination-local/
+/assignments/HW*/private/

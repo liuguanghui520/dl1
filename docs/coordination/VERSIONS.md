@@ -1,0 +1,25 @@
+# 版本记录
+
+## 里程碑
+
+| 标签 | 输入提交 | 保存范围 | 核验入口 |
+| --- | --- | --- | --- |
+| `DL26-PROJECT-M001` | [`f9a731b`](https://github.com/liuguanghui520/dl1/commit/f9a731baffc74569d847754685d0afd35897f0f1) | P00 协作规则、P01 六份任务清单和验收记录，不含实验成果 | [阶段文件](https://github.com/liuguanghui520/dl1/tree/DL26-PROJECT-M001) · [相对输入的变更](https://github.com/liuguanghui520/dl1/compare/f9a731baffc74569d847754685d0afd35897f0f1...DL26-PROJECT-M001) |
+
+用唯一标签定位保存版本。标签指向的完整提交 SHA 在提交生成后由 Git 解析，另存于本机核验记录。即使后续 `main` 前进，仍可按以下命令还原该里程碑的版本信息。
+
+```powershell
+git rev-parse 'DL26-PROJECT-M001^{commit}'
+git show --stat --oneline DL26-PROJECT-M001
+git ls-remote origin refs/tags/DL26-PROJECT-M001 'refs/tags/DL26-PROJECT-M001^{}'
+```
+
+带注释标签的第一项是标签对象，末尾带 `^{}` 的一项才是目标提交。
+
+## 保存步骤
+
+1. 统一主控为项目分配 `DL26-PROJECT-Mnnn`，为单次作业分配 `DL26-Hnn-Mnnn`。定稿使用 `DL26-Hnn-FINAL-Vn`。先查本地和远端，已用标签不可移动或覆盖。
+2. 记录本次任务编号、输入 SHA 和交付清单。实验另记实际运行代码、必要配置和输出依据。公开仓库不新增未脱敏报告、密钥、聊天记录、原始大数据或训练权重。
+3. 仅暂存本次通过检查的文件。运行 `git diff --cached --name-status`、`git diff --cached --check`，复查差异后，以方括号包围的任务或里程碑编号作为提交前缀。
+4. 给该提交创建带注释的标签。将目标分支与指定标签一同原子推送。遇到远程分歧先复核，不强推。
+5. 核对远程分支和标签解引用后的提交 SHA，记录推送结果与时间。如连接中断，先查询远端，再决定是否补推，避免重复提交。
