@@ -1,17 +1,37 @@
 # 任务登记
 
-## DL26-PROJECT-M001
+## DL26-PROJECT-M002 · 当前执行范围
+
+2026-12-19（北京时间），输入版本 `fce77c720ddacb3916b0c554a8b88461934577b5`。六个作业主控均已按编号确认本轮 P01 范围修订。实际解题、实验与报告尚未启动。
+
+| 作业 | 最终修订回执 | 保留范围 | 拓展一 | 拓展二 | 计划项 |
+| --- | --- | --- | --- | --- | ---: |
+| [HW01](../../assignments/HW01/STATUS.md) | `DL26-H01-P01-T03-R01` | 三题，保留 tanh 讨论 | 无 | 无 | 9 |
+| [HW02](../../assignments/HW02/STATUS.md) | `DL26-H02-P01-T03-R01` | 四道必做及一道加分题 | 第 5 题，梯度计时对比 | 无其他加分题 | 13 |
+| [HW03](../../assignments/HW03/STATUS.md) | `DL26-H03-P01-T03-R01` | 非 Qt 自检、实验 1–6，17 问 | 第 1 条，数据增强对照 | 第 4 条，Grad-CAM 热力图 | 11 |
+| [HW04](../../assignments/HW04/STATUS.md) | `DL26-H04-P01-T03-R01` | 非 Qt 自检、实验 1–5，12 问 | 第 5 条，COCO 导出和静态 PR 曲线 | 第 6 条，核心层命令行接口 | 12 |
+| [HW05](../../assignments/HW05/STATUS.md) | `DL26-H05-P01-T03-R01` | 非 Qt 自检、实验 1–6，17 问 | 第 6 条，文本分析命令行接口 | 第 1 条，Word2Vec 与 TF-IDF 对比 | 15 |
+| [HW06](../../assignments/HW06/STATUS.md) | `DL26-H06-P01-T03-R01` | Step 0–8，23 问 | 加分项第 3 条，离线集成测试 | 综合任务 B，向量与 BM25 混合检索 | 17 |
+| **合计** | **6 份已核对** | **69 道实验思考题** | **5 条** | **4 条** | **77** |
+
+- Qt 相关任务取消。HW03 的 E07、HW04 的 E06、HW05 的 E07 和 HW06 的 E09 各撤销 T01、T02 两条，原编号保留在历史版本中，不复用。HW04 的 E00 保留非 Qt 自检，去掉两道 Qt 题。
+- T03 的选题取代 T02。每份作业优先选足两条不同拓展。HW01 没有独立拓展题，HW02 只有梯度计时一题，E05 的计时与分析合计一条。HW03 至 HW06 各选两条，全项目共九条。
+- 本次撤销八个界面计划项，新增八个拓展计划项（HW03 至 HW06 各增 E90-T01 和 E90-T02），总数仍为 77。计划项含自检、分析和报告等步骤。HW06 的两处独立实现保留为正文，混合检索与三列对照合计一条拓展。
+
+## DL26-PROJECT-M001 · 历史记录
+
+以下为[首版快照](https://github.com/liuguanghui520/dl1/tree/DL26-PROJECT-M001/assignments)，仅供追溯。
 
 2026-12-19（北京时间），输入版本 `f9a731baffc74569d847754685d0afd35897f0f1`。本轮每个作业主控收到一条组合指令，先核对 P00 的身份、仓库和题目，匹配后完成 P01。两个编号随同一轮结果交回。
 
 | 作业清单 | P00 核对编号 | P01 规划编号 | 计划项 | 复核范围 |
 | --- | --- | --- | ---: | --- |
-| [HW01](../../assignments/HW01/STATUS.md) | `DL26-H01-P00-T01-R01` | `DL26-H01-P01-T01-R01` | 9 | 三题及对照实验设计 |
-| [HW02](../../assignments/HW02/STATUS.md) | `DL26-H02-P00-T01-R01` | `DL26-H02-P01-T01-R01` | 13 | 含 2 项可选加分计划 |
-| [HW03](../../assignments/HW03/STATUS.md) | `DL26-H03-P00-T01-R01` | `DL26-H03-P01-T01-R01` | 11 | 七个实验与 19 问 |
-| [HW04](../../assignments/HW04/STATUS.md) | `DL26-H04-P00-T01-R01` | `DL26-H04-P01-T01-R01` | 12 | 实验 0–6 与 17 问 |
-| [HW05](../../assignments/HW05/STATUS.md) | `DL26-H05-P00-T01-R01` | `DL26-H05-P01-T01-R01` | 15 | 含 2 项 GUI 补充计划，正文 17 问 |
-| [HW06](../../assignments/HW06/STATUS.md) | `DL26-H06-P00-T01-R01` | `DL26-H06-P01-T01-R01` | 17 | 含 2 项待确认 LLM 条件的计划，正文 26 问 |
+| [HW01](https://github.com/liuguanghui520/dl1/blob/DL26-PROJECT-M001/assignments/HW01/STATUS.md) | `DL26-H01-P00-T01-R01` | `DL26-H01-P01-T01-R01` | 9 | 三题及对照实验设计 |
+| [HW02](https://github.com/liuguanghui520/dl1/blob/DL26-PROJECT-M001/assignments/HW02/STATUS.md) | `DL26-H02-P00-T01-R01` | `DL26-H02-P01-T01-R01` | 13 | 含 2 项可选加分计划 |
+| [HW03](https://github.com/liuguanghui520/dl1/blob/DL26-PROJECT-M001/assignments/HW03/STATUS.md) | `DL26-H03-P00-T01-R01` | `DL26-H03-P01-T01-R01` | 11 | 七个实验与 19 问 |
+| [HW04](https://github.com/liuguanghui520/dl1/blob/DL26-PROJECT-M001/assignments/HW04/STATUS.md) | `DL26-H04-P00-T01-R01` | `DL26-H04-P01-T01-R01` | 12 | 实验 0–6 与 17 问 |
+| [HW05](https://github.com/liuguanghui520/dl1/blob/DL26-PROJECT-M001/assignments/HW05/STATUS.md) | `DL26-H05-P00-T01-R01` | `DL26-H05-P01-T01-R01` | 15 | 含 2 项 GUI 补充计划，正文 17 问 |
+| [HW06](https://github.com/liuguanghui520/dl1/blob/DL26-PROJECT-M001/assignments/HW06/STATUS.md) | `DL26-H06-P00-T01-R01` | `DL26-H06-P01-T01-R01` | 17 | 含 2 项待确认 LLM 条件的计划，正文 26 问 |
 | **合计** | **6 份匹配** | **6 份清单** | **77** | **执行任务尚未派发** |
 
 - **通信检查**　统一主控逐一核对本机项目、来源聊天、发送轮次、完成状态及最终回执里的两个编号，六份均匹配。采用上级读取回执的方式。下级主动发信未启用、未测试。
@@ -20,7 +40,7 @@
 
 ## 编号与防重
 
-- `DL26-H03-E04-T01` 表示 2026 年课程第 3 次作业、实验 4 的第 1 项计划。E 对应题号、实验号或 Step，E00 为环境检查，E99 为报告收尾。
+- `DL26-H03-E04-T01` 表示 2026 年课程第 3 次作业、实验 4 的第 1 项计划。E 对应题号、实验号或 Step，E00 为环境检查，E90 为单列拓展，E99 为报告收尾。
 - 实际派工前，由统一主控登记执行编号，再由对应作业主控派发。例如 `DL26-H03-E04-T01-R01` 为首次执行的格式示例，尚未派发。需要重新执行时递增 R，原记录保留。
 - P00、P01 等协调工作用 P 标识阶段。项目与作业的保存标签见[版本记录](VERSIONS.md)。
 - 每条执行记录保留编号、负责人、输入版本、写入路径、当前状态、回执、验证依据和下一依赖。记录应能区分已派发、已回执、已验收和已推送。仅缺回执时先核实已有产物，避免重复运行。
