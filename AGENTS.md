@@ -13,6 +13,10 @@
 - 保留原题、教学工程布局和原始数据。按需新建目录。新增可执行代码时补充可复现的运行方法与测试，遵循现有工程的布局。
 - 文档使用 UTF-8、仓库相对路径和清晰的分节标题。嵌套列表缩进两格。
 
+## Word 报告
+
+各作业主控从 `assignments/HWnn/report/template/` 取对应模板。按[Word 报告模板](docs/coordination/STANDARDS.md#word-报告模板)套用原生样式，正文小四宋体，英文和数字用 Times New Roman，标题独立于正文。已有稿件保留原件，在副本中调整。含个人信息的文件只存入本次作业的 `private/`。
+
 ## 实时进度
 
 - 作业主控在派工、回执、受阻、恢复、部分完成和验收时，立即更新本次 `STATUS.md` 的“最新进展”和对应计划行末列“状态”。统一主控维护 [PROGRESS.md](docs/coordination/PROGRESS.md) 的阶段表与日期。具体取值见[主控交接](docs/coordination/MASTER.md)。
