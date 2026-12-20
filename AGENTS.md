@@ -13,6 +13,12 @@
 - 保留原题、教学工程布局和原始数据。按需新建目录。新增可执行代码时补充可复现的运行方法与测试，遵循现有工程的布局。
 - 文档使用 UTF-8、仓库相对路径和清晰的分节标题。嵌套列表缩进两格。
 
+## 实时进度
+
+- 作业主控在派工、回执、受阻、恢复、部分完成和验收时，立即更新本次 `STATUS.md` 的“最新进展”和对应计划行末列“状态”。统一主控维护 [PROGRESS.md](docs/coordination/PROGRESS.md) 的阶段表与日期。具体取值见[主控交接](docs/coordination/MASTER.md)。
+- 开始协调工作时确认本机看板可用。服务未运行时，按 [README](README.md) 中的 `.\.venv\Scripts\python.exe -B -X utf8 -m tools.progress` 启动。保持侧栏实时刷新，避免重复启动或重复开页。单任务执行聊天不改看板、不操作服务。
+- 看板测试使用 `.\.venv\Scripts\python.exe -B -X utf8 -m unittest discover -s tests -p 'test_progress*.py'`。提交主题在唯一编号后用一句话概括实际修改。
+
 ## 环境与验证
 
 - 按 [README](README.md) 在根目录创建 Python 3.11 的 `.venv`。依赖使用 `requirements-p02.txt` 和 Windows 版本约束。脚本直接运行，无构建步骤。

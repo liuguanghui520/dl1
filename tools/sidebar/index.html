@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>深度学习 · 作业进度</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
+ <symbol id="layers" viewBox="0 0 24 24">
+  <path d="m2 7 10-5 10 5-10 5zM2 12l10 5 10-5M2 17l10 5 10-5"/>
+ </symbol>
+ <symbol id="refresh" viewBox="0 0 24 24">
+  <path d="M20 11a8 8 0 0 0-14-4L3 10m0-6v6h6m-5 3a8 8 0 0 0 14 4l3-3m0 6v-6h-6"/>
+ </symbol>
+ <symbol id="flag" viewBox="0 0 24 24">
+  <path d="M5 21V4c6-4 9 4 15 0v10c-6 4-9-4-15 0"/>
+ </symbol>
+ <symbol id="HW01-icon" viewBox="0 0 24 24">
+  <circle cx="12" cy="5" r="2.6"/><circle cx="5" cy="18" r="2.6"/><circle cx="19" cy="18" r="2.6"/>
+  <path d="m10.7 7.3-4.4 8.4m11.4 0-4.4-8.4M8 18h8"/>
+ </symbol>
+ <symbol id="HW02-icon" viewBox="0 0 24 24">
+  <path d="M3 4v16h18M6 7c3 0 3.5 9 7 9s4-10 8-11"/><circle cx="13" cy="16" r="1.4" fill="currentColor"/>
+ </symbol>
+ <symbol id="HW03-icon" viewBox="0 0 24 24">
+  <rect x="3" y="3" rx="3.5" width="18" height="18"/><path d="m3.5 17 5.5-5.5 4.5 4.5 3.5-3.5 4 4"/><circle cx="15.5" cy="8.5" r="1.7"/>
+ </symbol>
+ <symbol id="HW04-icon" viewBox="0 0 24 24">
+  <path d="M3 8V5q0-2 2-2h3m8 0h3q2 0 2 2v3M3 16v3q0 2 2 2h3m8 0h3q2 0 2-2v-3"/><rect x="8" y="8" rx="1" width="8" height="8"/>
+ </symbol>
+ <symbol id="HW05-icon" viewBox="0 0 24 24">
+  <path d="M4 5h16M12 3v2M7.5 5c.5 6 5 12 13.5 15M16.5 5C16 11 11 17 3 20"/>
+ </symbol>
+ <symbol id="HW06-icon" viewBox="0 0 24 24">
+  <ellipse cx="10" cy="5.5" rx="7" ry="3"/><path d="M3 5.5V17q0 3 7 3m7-14.5V9M3 11q0 3 6 3"/><circle cx="16" cy="15" r="4"/><path d="m19 18 3 3"/>
+ </symbol>
+</svg>
+<main>
+  <header class="line">
+    <h1><span class="brand"><svg aria-hidden="true"><use href="#layers"/></svg></span>深度学习作业</h1>
+    <div class="sync">
+      <span id="clock">正在连接</span>
+      <button type="button" id="reload" aria-label="立即刷新" title="立即刷新">
+        <svg aria-hidden="true"><use href="#refresh"/></svg>
+      </button>
+    </div>
+  </header>
+  <p id="error" role="alert" hidden></p>
+  <div id="view" hidden>
+    <section id="overview" aria-label="阶段与排期">
+      <svg class="contour" viewBox="0 0 500 190" preserveAspectRatio="none" aria-hidden="true"></svg>
+      <div class="line intro">
+        <div>
+          <span id="phase"></span>
+          <h2 id="heading"></h2>
+          <div class="target"><svg aria-hidden="true"><use href="#flag"/></svg>终稿目标 <b id="goal"></b></div>
+        </div>
+        <div class="dial">
+          <svg id="ring" viewBox="0 0 100 100" aria-hidden="true"></svg>
+          <span id="ratio"></span><span>阶段完成</span>
+        </div>
+      </div>
+      <ol id="roadmap"></ol>
+    </section>
+    <section id="progress" class="card">
+      <div class="line section-head">
+        <h2>分项进度</h2>
+        <span id="total" aria-live="polite"></span>
+      </div>
+      <div id="list"></div>
+      <div id="states"></div>
+    </section>
+    <section id="changes" class="card">
+      <div class="line section-head">
+        <h2>近期修改</h2>
+        <span id="working"></span>
+      </div>
+      <div id="groups"></div>
+      <div id="commits"></div>
+    </section>
+    <footer>北京时间 · 页面可见时每 5 秒检查本地清单和 Git</footer>
+  </div>
+</main>
+</body>
+</html>
