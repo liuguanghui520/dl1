@@ -4,6 +4,7 @@
 
 | 标签 | 输入提交 | 保存范围 | 核验入口 |
 | --- | --- | --- | --- |
+| `DL26-PROJECT-M006` | [`038110b`](https://github.com/liuguanghui520/dl1/commit/038110b8a05a81e76f2dea16ea0ffaa8c68d61af) | 交接前两次作业，预留首项并接通看板开工状态 | [阶段文件](https://github.com/liuguanghui520/dl1/tree/DL26-PROJECT-M006) · [相对输入的变更](https://github.com/liuguanghui520/dl1/compare/DL26-PROJECT-M005...DL26-PROJECT-M006) |
 | `DL26-PROJECT-M005` | [`52458ff`](https://github.com/liuguanghui520/dl1/commit/52458ff0302fc35eb9229f9ec4532990c3fff9a8) | 增加实时作业看板、分项状态和近期修改时间线 | [阶段文件](https://github.com/liuguanghui520/dl1/tree/DL26-PROJECT-M005) · [相对输入的变更](https://github.com/liuguanghui520/dl1/compare/DL26-PROJECT-M004...DL26-PROJECT-M005) |
 | `DL26-PROJECT-M004` | [`1d50fdc`](https://github.com/liuguanghui520/dl1/commit/1d50fdcc814f19efc395360259372416bcbb1da8) | P02 六份作业的非 Qt 运行环境、数据准备、离线验证与证据 | [阶段文件](https://github.com/liuguanghui520/dl1/tree/DL26-PROJECT-M004) · [相对输入的变更](https://github.com/liuguanghui520/dl1/compare/DL26-PROJECT-M003...DL26-PROJECT-M004) |
 | `DL26-PROJECT-M003` | [`9062a57`](https://github.com/liuguanghui520/dl1/commit/9062a576ca9ff791abed7d33f301748a57fb0a13) | 统一六份作业完成期限和倒排计划，P02 等待通知 | [阶段文件](https://github.com/liuguanghui520/dl1/tree/DL26-PROJECT-M003) · [相对输入的变更](https://github.com/liuguanghui520/dl1/compare/DL26-PROJECT-M002...DL26-PROJECT-M003) |
@@ -13,9 +14,9 @@
 用唯一标签定位保存版本。标签指向的完整提交 SHA 在提交生成后由 Git 解析，另存于本机核验记录。即使后续 `main` 前进，仍可按以下命令还原该里程碑的版本信息。
 
 ```powershell
-git rev-parse 'DL26-PROJECT-M005^{commit}'
-git show --stat --oneline DL26-PROJECT-M005
-git ls-remote origin refs/tags/DL26-PROJECT-M005 'refs/tags/DL26-PROJECT-M005^{}'
+git rev-parse 'DL26-PROJECT-M006^{commit}'
+git show --stat --oneline DL26-PROJECT-M006
+git ls-remote origin refs/tags/DL26-PROJECT-M006 'refs/tags/DL26-PROJECT-M006^{}'
 ```
 
 带注释标签的第一项是标签对象，末尾带 `^{}` 的一项才是目标提交。

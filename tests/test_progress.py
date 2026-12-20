@@ -49,6 +49,31 @@ class ProgressTests(unittest.TestCase):
             self.assertEqual(result["total"], 6)
             self.assertEqual(result["counts"][state], 1)
 
+    def test_direct_start_in_either_homework_updates_only_the_displayed_phase(self):
+        path = self.root / "docs/coordination/PROGRESS.md"
+        plan = path.read_text(encoding="utf-8").replace("P03 | 阶段 | 范围 | 未启动",
+                                                        "P03 | 阶段 | 范围 | 待启动")
+        path.write_text(plan, encoding="utf-8")
+
+        def displayed():
+            return progress.progress(self.root)["phases"][3]["state"]
+
+        for i in (1, 2):
+            target = self.root / f"assignments/HW0{i}/STATUS.md"
+            source = target.read_text(encoding="utf-8")
+            target.write_text(source.replace("示例", "已就绪"), encoding="utf-8")
+            self.assertEqual(displayed(), "待启动")
+            active = source.replace("未开始", "进行中")
+            target.write_text(active.replace("E01", "E00"), encoding="utf-8")
+            self.assertEqual(displayed(), "待启动")
+            target.write_text(active, encoding="utf-8")
+            self.assertEqual(displayed(), "进行中")
+            self.assertEqual(path.read_text(encoding="utf-8"), plan)
+            path.write_text(plan.replace("待启动", "受阻"), encoding="utf-8")
+            self.assertEqual(displayed(), "受阻")
+            path.write_text(plan, encoding="utf-8")
+            target.write_text(source, encoding="utf-8")
+
     def test_incomplete_or_duplicate_tables_never_report_success(self):
         data = self.first.read_text(encoding="utf-8")
         for bad in (data + data, data.replace("H01", "H02"), data.replace("未开始", "未知"),

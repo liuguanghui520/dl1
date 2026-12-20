@@ -75,6 +75,12 @@ def progress(root):
         item = homework(path.read_text(encoding="utf-8-sig"), number, sizes[code])
         item["due"] = due[code]
         items.append(item)
+    # 子主控可直接接单。在统一主控同步前只更新展示，预留编号和自检不算开工。
+    if phases[3]["state"] == "待启动" and any(
+        task["state"] != "未开始" and "-E00-" not in task["id"] and "-E99-" not in task["id"]
+        for item in items if item["id"] in {"HW01", "HW02"} for task in item["tasks"]
+    ):
+        phases[3]["state"] = "进行中"
     counts = Counter(task["state"] for item in items for task in item["tasks"])
     return {"goal": f"{goal[1]}/{goal[2]} {goal[3]}", "phases": phases,
             "assignments": items, "counts": counts, "total": sum(counts.values())}
