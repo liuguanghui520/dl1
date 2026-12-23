@@ -1,2 +1,11 @@
 # Preserve PDF byte offsets when checking out on Windows.
 *.pdf binary
+
+# HW06 verifies the byte counts of the original Windows outputs on checkout.
+assignments/HW06/results/R01/**/*.csv text eol=crlf
+assignments/HW06/results/R01/**/*.json text eol=crlf
+assignments/HW06/results/R01/**/*.md text eol=crlf
+assignments/HW06/results/R01/**/*.txt text eol=crlf
+# Both generators end the last record with a blank separator included in that count.
+assignments/HW06/results/R01/answer/output/steps/step7_generate/answers.md whitespace=-blank-at-eof
+assignments/HW06/results/R01/cost/output/steps/step6_compare/contexts.txt whitespace=-blank-at-eof

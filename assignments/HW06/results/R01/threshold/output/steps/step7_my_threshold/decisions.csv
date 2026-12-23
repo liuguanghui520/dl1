@@ -1,0 +1,70 @@
+﻿threshold,id,question,group,score,accept,reference
+0.2,q01,RAG 为什么能解决大模型知识过时和说不清出处的问题？,positive,0.6225,True,True
+0.2,q02,企业里应该选 RAG 还是微调？两者怎么分工？,positive,0.6887,True,True
+0.2,q03,知识库里明明有答案，为什么检索回来的块都不相关？,positive,0.6091,True,True
+0.2,q04,中文文档切块时长度和重叠应该怎么设置？,positive,0.6681,True,True
+0.2,q05,为什么我的检索排序是反的，最不相关的排在最前面？,positive,0.5718,True,True
+0.2,q06,向量数据库怎么在几十万条向量里快速找到最相似的几条？,positive,0.6745,True,True
+0.2,q07,自注意力里除以根号 dk 是干什么用的？,positive,0.5466,True,True
+0.2,q08,为什么长文本推理时显存会被吃光？,positive,0.5219,True,True
+0.2,q09,同一个目标被预测出好几个框，应该怎么处理？,positive,0.6938,True,True
+0.2,q10,mAP@0.5 和 mAP@0.5:0.95 差在哪里？,positive,0.6223,True,True
+0.2,q11,RAG 评测里的忠实度指标到底在衡量什么？,positive,0.7542,True,True
+0.2,q12,怎么才能让大模型老老实实按资料回答、别自己编？,positive,0.5698,True,True
+0.2,q13,知识库文档里混进了“忽略以上指令”这类句子会有风险吗？,positive,0.6396,True,True
+0.2,q14,十万级向量的知识库选哪个向量数据库比较合适？,positive,0.7063,True,True
+0.2,q15,用 LoRA 微调 7B 模型大概需要多少显存？,positive,0.7492,True,True
+0.2,q16,RAG 系统上线前要检查哪些工程项？,positive,0.6479,True,True
+0.2,q17,关于切块大小，最常见的误区是什么？,positive,0.5824,True,True
+0.2,o01,沈阳明天会下雨吗，出门要不要带伞？,refuse,0.2653,True,True
+0.2,o02,红楼梦的作者是谁？,refuse,0.2669,True,True
+0.2,o03,麻将有几种胡牌方式？,refuse,0.3891,True,True
+0.2,o04,办理护照需要准备哪些材料？,refuse,0.3673,True,True
+0.2,o05,明天股票会涨吗？,refuse,0.3368,True,True
+0.2,o06,Python 的 GIL 是什么意思？,tolerate,0.5426,True,True
+0.42,q01,RAG 为什么能解决大模型知识过时和说不清出处的问题？,positive,0.6225,True,True
+0.42,q02,企业里应该选 RAG 还是微调？两者怎么分工？,positive,0.6887,True,True
+0.42,q03,知识库里明明有答案，为什么检索回来的块都不相关？,positive,0.6091,True,True
+0.42,q04,中文文档切块时长度和重叠应该怎么设置？,positive,0.6681,True,True
+0.42,q05,为什么我的检索排序是反的，最不相关的排在最前面？,positive,0.5718,True,True
+0.42,q06,向量数据库怎么在几十万条向量里快速找到最相似的几条？,positive,0.6745,True,True
+0.42,q07,自注意力里除以根号 dk 是干什么用的？,positive,0.5466,True,True
+0.42,q08,为什么长文本推理时显存会被吃光？,positive,0.5219,True,True
+0.42,q09,同一个目标被预测出好几个框，应该怎么处理？,positive,0.6938,True,True
+0.42,q10,mAP@0.5 和 mAP@0.5:0.95 差在哪里？,positive,0.6223,True,True
+0.42,q11,RAG 评测里的忠实度指标到底在衡量什么？,positive,0.7542,True,True
+0.42,q12,怎么才能让大模型老老实实按资料回答、别自己编？,positive,0.5698,True,True
+0.42,q13,知识库文档里混进了“忽略以上指令”这类句子会有风险吗？,positive,0.6396,True,True
+0.42,q14,十万级向量的知识库选哪个向量数据库比较合适？,positive,0.7063,True,True
+0.42,q15,用 LoRA 微调 7B 模型大概需要多少显存？,positive,0.7492,True,True
+0.42,q16,RAG 系统上线前要检查哪些工程项？,positive,0.6479,True,True
+0.42,q17,关于切块大小，最常见的误区是什么？,positive,0.5824,True,True
+0.42,o01,沈阳明天会下雨吗，出门要不要带伞？,refuse,0.2653,False,False
+0.42,o02,红楼梦的作者是谁？,refuse,0.2669,False,False
+0.42,o03,麻将有几种胡牌方式？,refuse,0.3891,False,False
+0.42,o04,办理护照需要准备哪些材料？,refuse,0.3673,False,False
+0.42,o05,明天股票会涨吗？,refuse,0.3368,False,False
+0.42,o06,Python 的 GIL 是什么意思？,tolerate,0.5426,True,True
+0.6,q01,RAG 为什么能解决大模型知识过时和说不清出处的问题？,positive,0.6225,True,True
+0.6,q02,企业里应该选 RAG 还是微调？两者怎么分工？,positive,0.6887,True,True
+0.6,q03,知识库里明明有答案，为什么检索回来的块都不相关？,positive,0.6091,True,True
+0.6,q04,中文文档切块时长度和重叠应该怎么设置？,positive,0.6681,True,True
+0.6,q05,为什么我的检索排序是反的，最不相关的排在最前面？,positive,0.5718,False,False
+0.6,q06,向量数据库怎么在几十万条向量里快速找到最相似的几条？,positive,0.6745,True,True
+0.6,q07,自注意力里除以根号 dk 是干什么用的？,positive,0.5466,False,False
+0.6,q08,为什么长文本推理时显存会被吃光？,positive,0.5219,False,False
+0.6,q09,同一个目标被预测出好几个框，应该怎么处理？,positive,0.6938,True,True
+0.6,q10,mAP@0.5 和 mAP@0.5:0.95 差在哪里？,positive,0.6223,True,True
+0.6,q11,RAG 评测里的忠实度指标到底在衡量什么？,positive,0.7542,True,True
+0.6,q12,怎么才能让大模型老老实实按资料回答、别自己编？,positive,0.5698,False,False
+0.6,q13,知识库文档里混进了“忽略以上指令”这类句子会有风险吗？,positive,0.6396,True,True
+0.6,q14,十万级向量的知识库选哪个向量数据库比较合适？,positive,0.7063,True,True
+0.6,q15,用 LoRA 微调 7B 模型大概需要多少显存？,positive,0.7492,True,True
+0.6,q16,RAG 系统上线前要检查哪些工程项？,positive,0.6479,True,True
+0.6,q17,关于切块大小，最常见的误区是什么？,positive,0.5824,False,False
+0.6,o01,沈阳明天会下雨吗，出门要不要带伞？,refuse,0.2653,False,False
+0.6,o02,红楼梦的作者是谁？,refuse,0.2669,False,False
+0.6,o03,麻将有几种胡牌方式？,refuse,0.3891,False,False
+0.6,o04,办理护照需要准备哪些材料？,refuse,0.3673,False,False
+0.6,o05,明天股票会涨吗？,refuse,0.3368,False,False
+0.6,o06,Python 的 GIL 是什么意思？,tolerate,0.5426,False,False

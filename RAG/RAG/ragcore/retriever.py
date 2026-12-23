@@ -25,17 +25,23 @@ class Retriever:
         self.embedder = embedder
 
     def retrieve(self, query: str, top_k: int = config.DEFAULT_TOP_K,
-                 min_score: float = 0.0) -> List[Dict]:
+                 min_score: float = 0.0, *, mode: str = "vector") -> List[Dict]:
         """检索与问题最相关的分块。
 
         Args:
             query: 用户问题
             top_k: 返回条数
             min_score: 相似度下限（低于该值直接丢弃，用于“宁缺毋滥”）
+            mode: vector 使用余弦分。bm25 与 rrf 仅用于检索排名对照。
 
         Returns:
             [{rank, score, distance, source, chunk_index, doc_id, content}, ...]
         """
+        if mode != "vector":
+            if min_score:
+                raise ValueError("仅向量模式支持余弦相似度阈值")
+            from .hybrid import alternative
+            return alternative(self, query, top_k, mode)
         query = (query or "").strip()
         if not query:
             return []

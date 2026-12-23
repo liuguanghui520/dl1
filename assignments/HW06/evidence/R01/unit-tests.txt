@@ -1,0 +1,35 @@
+test_bigrams_stop_at_punctuation_and_alphanumeric_words (test_hw06_hybrid.HybridTests.test_bigrams_stop_at_punctuation_and_alphanumeric_words) ... ok
+test_bm25_returns_distinct_matching_blocks_even_with_one_source (test_hw06_hybrid.HybridTests.test_bm25_returns_distinct_matching_blocks_even_with_one_source) ... ok
+test_empty_inputs_return_no_blocks (test_hw06_hybrid.HybridTests.test_empty_inputs_return_no_blocks) ... ok
+test_first_matching_source_inside_five_and_zero_credit_on_miss (test_hw06_hybrid.HybridTests.test_first_matching_source_inside_five_and_zero_credit_on_miss) ... ok
+test_rrf_adds_one_vote_per_route_and_breaks_ties_by_key (test_hw06_hybrid.HybridTests.test_rrf_adds_one_vote_per_route_and_breaks_ties_by_key) ... ok
+test_rrf_handles_missing_terms_and_limits_candidates (test_hw06_hybrid.HybridTests.test_rrf_handles_missing_terms_and_limits_candidates) ... ok
+test_vector_baseline_uses_default_route (test_hw06_hybrid.HybridTests.test_vector_baseline_uses_default_route) ... ok
+同库校验通过 kb_6168b009f777
+R01 Step 5 / Step 8 offline  K=5  n=17
+Recall@1=0.764706  Recall@3=0.941176  Recall@5=1.000000  MRR=0.867647
+两份报告三位小数一致，最大绝对误差 0.00035294
+test_offline_k5 (test_hw06_regression.OfflineRetrievalRegression.test_offline_k5) ... ok
+test_order_does_not_affect_alignment (test_hw06_regression.OfflineRetrievalRegression.test_order_does_not_affect_alignment) ... ok
+已检出反例：两侧同缺一题、重复 ID
+test_rejects_missing_and_duplicate_ids (test_hw06_regression.OfflineRetrievalRegression.test_rejects_missing_and_duplicate_ids) ... ok
+已检出反例：单侧错名次、两侧同步错名次并篡改命中与倒数
+test_rejects_single_and_matching_rank_errors (test_hw06_regression.OfflineRetrievalRegression.test_rejects_single_and_matching_rank_errors) ... ok
+test_blank_input_has_no_chunks (test_hw06_split.SplitTextTests.test_blank_input_has_no_chunks) ... ok
+test_carry_overflow_emits_full_chunk_then_reuses_remainder (test_hw06_split.SplitTextTests.test_carry_overflow_emits_full_chunk_then_reuses_remainder) ... ok
+test_long_paragraph_splits_after_each_supported_terminator (test_hw06_split.SplitTextTests.test_long_paragraph_splits_after_each_supported_terminator) ... ok
+test_long_unbroken_text_uses_size_minus_overlap_stride (test_hw06_split.SplitTextTests.test_long_unbroken_text_uses_size_minus_overlap_stride) ... ok
+test_minimum_size_includes_the_joining_newline (test_hw06_split.SplitTextTests.test_minimum_size_includes_the_joining_newline) ... ok
+test_overflow_carries_the_previous_suffix (test_hw06_split.SplitTextTests.test_overflow_carries_the_previous_suffix) ... ok
+test_overlap_at_or_above_size_is_capped_and_progresses (test_hw06_split.SplitTextTests.test_overlap_at_or_above_size_is_capped_and_progresses) ... ok
+test_short_paragraph_keeps_sentence_punctuation_and_single_newlines (test_hw06_split.SplitTextTests.test_short_paragraph_keeps_sentence_punctuation_and_single_newlines) ... ok
+test_spans_require_suffix_prefix_alignment_and_respect_the_cap (test_hw06_split.SplitTextTests.test_spans_require_suffix_prefix_alignment_and_respect_the_cap) ... ok
+test_below_rejected_before_rounding (test_hw06_threshold.ThresholdTests.test_below_rejected_before_rounding) ... ok
+test_empty_hits_refused_even_at_zero (test_hw06_threshold.ThresholdTests.test_empty_hits_refused_even_at_zero) ... ok
+test_exact_match_accepted (test_hw06_threshold.ThresholdTests.test_exact_match_accepted) ... ok
+test_unsorted_candidates (test_hw06_threshold.ThresholdTests.test_unsorted_candidates) ... ok
+
+----------------------------------------------------------------------
+Ran 24 tests in 0.022s
+
+OK

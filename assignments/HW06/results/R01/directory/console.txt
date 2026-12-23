@@ -1,0 +1,38 @@
+$ .venv/Scripts/python -B -X utf8 assignments/HW06/code/inventory.py R01
+实际目录  assignments/HW06/results/R01/
+字节      相对路径
+     587  load/output/steps/step1_load/load_report.csv
+    8029  load/output/steps/step1_load/preview.txt
+    2224  split/output/steps/step2_split/split_stats.csv
+    4105  split/output/steps/step2_split/chunk_examples.txt
+    7911  my_split/output/steps/step2_my_split/split_compare.csv
+     648  embed/output/steps/step3_embed/embed_report.md
+     720  pairs/output/steps/step3_pairs/pairs.csv
+    1625  build1/output/steps/step4_index/index_report.md
+    1628  build2/output/steps/step4_index/index_report.md
+     259  update/output/steps/step4_update/reinsert.json
+    2849  search/output/steps/step5_search/search_report.md
+    3917  search/output/steps/step5_search/search_results.csv
+    1207  rewrite/output/steps/step5_compare/paraphrases.csv
+   17155  rewrite/output/steps/step5_compare/candidates.csv
+   47396  prompt/output/steps/step6_prompt/prompt_samples.txt
+   32594  cost/output/steps/step6_compare/contexts.txt
+    1079  cost/output/steps/step6_compare/costs.csv
+    5002  answer/output/steps/step7_generate/answers.md
+    6278  threshold/output/steps/step7_my_threshold/decisions.csv
+    1483  threshold/output/steps/step7_my_threshold/citations.csv
+    3600  k3/output/steps/step8_evaluate/eval_report.md
+    2899  k3/output/steps/step8_evaluate/eval_details.csv
+   25496  k3/output/steps/step8_evaluate/metrics.png
+    3600  k5/output/steps/step8_evaluate/eval_report.md
+    2897  k5/output/steps/step8_evaluate/eval_details.csv
+   25203  k5/output/steps/step8_evaluate/metrics.png
+    3601  k10/output/steps/step8_evaluate/eval_report.md
+    2894  k10/output/steps/step8_evaluate/eval_details.csv
+   25455  k10/output/steps/step8_evaluate/metrics.png
+    1209  regression/console.txt
+    4315  hybrid/output/steps/step5_hybrid/search_report.md
+    9971  hybrid/output/steps/step5_hybrid/ranks.csv
+   78280  hybrid/output/steps/step5_hybrid/comparison.png
+    2943  trace/output/steps/step5_trace/trace.csv
+FILES_OK  共 34 份关键产物
