@@ -1,0 +1,7 @@
+best.pt SHA256 39e02d355c4517309ee5ea21503136606b88b062aa28488eaf48f94521006ce1
+Distinct SHA256 values: 872 Cross-split duplicates: 0
+val matched all 8 metrics, 4686 valid COCO records
+test matched all 8 metrics, 4802 valid COCO records
+overpass @ 0.25: TP=15, detected=19, GT=19, P=0.7895, R=0.7895
+overpass @ 0.5: TP=11, detected=12, GT=19, P=0.9167, R=0.5789
+PASS training / split / evaluation / COCO / inference / CLI

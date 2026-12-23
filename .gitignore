@@ -21,3 +21,11 @@ __pycache__/
 /YOLO训练平台/YOLO训练平台/data/raw/
 /RAG/RAG/models/
 /RAG/RAG/chroma_data/
+
+# Office lock files and local HW04 datasets, model runs and image batches.
+~$*.docx
+/YOLO训练平台/YOLO训练平台/data/processed/hw04_grouped/
+/YOLO训练平台/YOLO训练平台/data/processed/hw04_s42/
+/YOLO训练平台/YOLO训练平台/runs/train/hw04_*/
+/YOLO训练平台/YOLO训练平台/runs/val/hw04_*/
+/YOLO训练平台/YOLO训练平台/runs/infer/hw04_*/

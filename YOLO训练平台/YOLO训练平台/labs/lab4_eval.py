@@ -5,7 +5,7 @@
 
 用途:
   在 val / test / train 划分上计算 Precision / Recall / mAP50 / mAP50-95 及
-  分类别 mAP50。默认使用本机已训练权重 rsod_best.pt。
+  分类别 AP50-95。默认使用本机已训练权重 rsod_best.pt。
 
 前置:
   实验 1 已生成 data.yaml; 存在可用权重(默认 weights/rsod_best.pt, 或实验 3 产出的 best.pt)。
@@ -36,6 +36,8 @@ def main() -> int:
     parser.add_argument("--iou", type=float, default=0.6)
     parser.add_argument("--imgsz", type=int, default=320)
     parser.add_argument("--batch", type=int, default=16)
+    parser.add_argument("--workers", type=int, default=8)
+    parser.add_argument("--device", default=None)
     parser.add_argument("--name", default="lab4_eval")
     args = parser.parse_args()
 
@@ -51,6 +53,8 @@ def main() -> int:
         iou=args.iou,
         imgsz=args.imgsz,
         batch=args.batch,
+        workers=args.workers,
+        device=args.device,
         half=False,
         plots=False,
         name=args.name,
@@ -72,7 +76,7 @@ def main() -> int:
         "mAP50-95": overall.get("metrics/mAP50-95(B)"),
     })
     if class_map:
-        _common.print_kv("分类别 mAP50", class_map)
+        _common.print_kv("分类别 AP50-95", class_map)
     print(f"\n评估目录: {res.save_dir}")
     print("\n[结论] EVAL_OK: 评估完成。")
     return 0

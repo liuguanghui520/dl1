@@ -1,0 +1,22 @@
+{
+  "ok": true,
+  "message": "推理完成",
+  "output_dir": null,
+  "stats": {
+    "frames": 93,
+    "detections": 713,
+    "per_class": {
+      "aircraft": 571,
+      "oiltank": 104,
+      "overpass": 22,
+      "playground": 16
+    },
+    "infer_time_sec": 7.5181,
+    "avg_fps": 12.37,
+    "current_fps": 43.505877659704794
+  },
+  "conf": 0.25,
+  "iou": 0.7,
+  "imgsz": 416,
+  "command": "infer"
+}

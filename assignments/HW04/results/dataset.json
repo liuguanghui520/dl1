@@ -1,0 +1,32 @@
+{
+  "raw_images": 936,
+  "xml": 936,
+  "matched": 936,
+  "excluded": 0,
+  "clipped_images": 17,
+  "clipped_boxes": 21,
+  "cross_split_equal_hashes": 21,
+  "splits": {
+    "train": {
+      "images": 749,
+      "aircraft": 4355,
+      "oiltank": 1436,
+      "overpass": 137,
+      "playground": 117
+    },
+    "val": {
+      "images": 94,
+      "aircraft": 431,
+      "oiltank": 169,
+      "overpass": 22,
+      "playground": 18
+    },
+    "test": {
+      "images": 93,
+      "aircraft": 588,
+      "oiltank": 93,
+      "overpass": 19,
+      "playground": 15
+    }
+  }
+}

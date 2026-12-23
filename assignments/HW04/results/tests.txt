@@ -1,0 +1,18 @@
+test_existing_output_is_protected_and_no_save_reports_no_path (test_hw04_cli.CliTests.test_existing_output_is_protected_and_no_save_reports_no_path) ... ok
+test_invalid_inputs_fail_before_model_initialization (test_hw04_cli.CliTests.test_invalid_inputs_fail_before_model_initialization) ... ok
+test_model_stream_uses_options_and_stdout_only_contains_json (test_hw04_cli.CliTests.test_model_stream_uses_options_and_stdout_only_contains_json) ... ok
+test_script_reports_actual_splits_and_issue_details (test_hw04_cli.CliTests.test_script_reports_actual_splits_and_issue_details) ... ok
+test_script_reports_nonzero_status_and_json_for_invalid_paths (test_hw04_cli.CliTests.test_script_reports_nonzero_status_and_json_for_invalid_paths) ... ok
+test_converts_corners_to_absolute_coco_width_height_and_one_based_ids (test_hw04_export.ExportTests.test_converts_corners_to_absolute_coco_width_height_and_one_based_ids) ... ok
+test_metrics_keep_iou_ranges_distinct_and_do_not_fill_missing_classes (test_hw04_export.ExportTests.test_metrics_keep_iou_ranges_distinct_and_do_not_fill_missing_classes) ... ok
+test_omits_empty_padding_boxes (test_hw04_export.ExportTests.test_omits_empty_padding_boxes) ... ok
+test_rejects_bad_ids_scores_boxes_and_counts (test_hw04_export.ExportTests.test_rejects_bad_ids_scores_boxes_and_counts) ... ok
+test_rejects_output_redirection (test_hw04_export.ExportTests.test_rejects_output_redirection) ... ok
+test_clip_keeps_visible_pixels_and_rejects_empty_boxes (test_hw04_pipeline.DataTests.test_clip_keeps_visible_pixels_and_rejects_empty_boxes) ... ok
+test_equal_hashes_share_one_split_without_changing_sizes (test_hw04_pipeline.DataTests.test_equal_hashes_share_one_split_without_changing_sizes) ... ok
+test_class_map_label_matches_ultralytics_multi_iou_maps (test_hw04_pipeline.EvalTests.test_class_map_label_matches_ultralytics_multi_iou_maps) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 3.233s
+
+OK

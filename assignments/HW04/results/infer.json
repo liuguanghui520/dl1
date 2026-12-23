@@ -1,0 +1,60 @@
+{
+  "25": {
+    "frames": 93,
+    "detections": 713,
+    "per_class": {
+      "aircraft": 571,
+      "oiltank": 104,
+      "overpass": 22,
+      "playground": 16
+    },
+    "avg_fps": 10.42,
+    "seconds": 8.9287
+  },
+  "50": {
+    "frames": 93,
+    "detections": 599,
+    "per_class": {
+      "aircraft": 474,
+      "oiltank": 98,
+      "overpass": 12,
+      "playground": 15
+    },
+    "avg_fps": 11.03,
+    "seconds": 8.4326
+  },
+  "cancel": {
+    "progress": [
+      [
+        1,
+        93
+      ],
+      [
+        2,
+        93
+      ],
+      [
+        3,
+        93
+      ]
+    ],
+    "sizes": [
+      [
+        915,
+        1044,
+        3
+      ],
+      [
+        915,
+        1044,
+        3
+      ],
+      [
+        915,
+        1044,
+        3
+      ]
+    ],
+    "message": "推理被提前结束"
+  }
+}

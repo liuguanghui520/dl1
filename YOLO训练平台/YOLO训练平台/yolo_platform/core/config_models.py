@@ -136,4 +136,4 @@ class InferConfig:
         """逐帧 predict 允许的参数白名单。"""
         keep = ("conf", "iou", "imgsz", "max_det", "classes",
                 "agnostic_nms", "augment", "device")
-        return {k: v for k in asdict(self).items() if k in keep and v is not None}
+        return {k: v for k, v in asdict(self).items() if k in keep and v is not None}
