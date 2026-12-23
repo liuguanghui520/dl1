@@ -1,0 +1,25 @@
+2026-12-20 10:48:25 UTC+08:00  |  Python 3.11.18  |  NumPy 2.4.6  |  CPU
+
+@'
+import unittest
+from assignments.HW01.code import check_forward
+suite = unittest.defaultTestLoader.discover('tests', 'test_hw01_forward.py')
+import test_hw01_forward
+test_hw01_forward.model = check_forward
+result = unittest.TextTestRunner(verbosity=2).run(suite)
+raise SystemExit(not result.wasSuccessful())
+'@ | .\.venv\Scripts\python.exe -B -X utf8 -
+
+test_forward_batch (test_hw01_forward.ForwardTests.test_forward_batch) ... FAIL
+test_forward_single (test_hw01_forward.ForwardTests.test_forward_single) ... FAIL
+test_large_logits_stay_finite (test_hw01_forward.ForwardTests.test_large_logits_stay_finite) ... FAIL
+test_non_square_logits_normalize_each_row (test_hw01_forward.ForwardTests.test_non_square_logits_normalize_each_row) ... FAIL
+test_rectangular_weights_accept_two_features (test_hw01_forward.ForwardTests.test_rectangular_weights_accept_two_features) ... ERROR
+test_softmax_columns (test_hw01_forward.ForwardTests.test_softmax_columns) ... FAIL
+test_softmax_rows (test_hw01_forward.ForwardTests.test_softmax_rows) ... FAIL
+test_softmax_single_preserves_shape (test_hw01_forward.ForwardTests.test_softmax_single_preserves_shape) ... ok
+test_square_weights_use_input_on_left (test_hw01_forward.ForwardTests.test_square_weights_use_input_on_left) ... FAIL
+ValueError: shapes (2,3) and (2,) not aligned: 3 (dim 1) != 2 (dim 0)
+Ran 9 tests in 0.022s
+FAILED (failures=7, errors=1)
+exit code = 1

@@ -1,0 +1,23 @@
+2026-12-20 11:38:20 UTC+08:00
+.\.venv\Scripts\python.exe -B -X utf8 -u -m assignments.HW01.code.train_activations
+Python 3.11.18 | torch 2.15.0+cu132 | torchvision 0.29.2+cu132
+CPU | threads=4 | float32 | seed set locally
+MNIST offline | train=60000 | test unused | flatten, pixels / 255
+784 -> 128 -> 10, bias=True | Sigmoid vs ReLU | cross entropy on logits
+Adam lr=0.001 | batch=128 | keep last | epochs=12
+Equal independent initial parameters verified | shared batch order
+epoch    sigmoid_loss    relu_loss    samples
+    1      0.68419819   0.41746888      60000
+    2      0.27610777   0.19336198      60000
+    3      0.21954502   0.14299354      60000
+    4      0.18452693   0.11228827      60000
+    5      0.15845736   0.09134914      60000
+    6      0.13908655   0.07649328      60000
+    7      0.12263036   0.06414590      60000
+    8      0.10934637   0.05487341      60000
+    9      0.09805662   0.04657086      60000
+   10      0.08856493   0.04027345      60000
+   11      0.07987829   0.03475673      60000
+   12      0.07270678   0.02976683      60000
+Training time (both models) = 100.09 s | CSV = assignments/HW01/results/03-loss.csv
+exit code = 0

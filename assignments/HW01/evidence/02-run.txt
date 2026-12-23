@@ -1,0 +1,73 @@
+2026-12-20 10:48:11 UTC+08:00  |  Python 3.11.18  |  NumPy 2.4.6  |  CPU
+
+.\.venv\Scripts\python.exe -B -X utf8 -m assignments.HW01.code.check_forward
+① 只算第一层，比较乘数顺序
+x = [1 2]  W1 = [[1, 2], [3, 4]]  b1 = [0. 0.]
+原版 a1 = [ 5. 11.]  修正 a1 = [ 7. 10.]
+第一题 x = [1.  0.5]  b1 = [0.1 0.2 0.3]
+W1 = [[0.1, 0.3, 0.5], [0.2, 0.4, 0.6]]  形状 (2, 3)
+原版 ValueError: shapes (2,3) and (2,) not aligned: 3 (dim 1) != 2 (dim 0)
+修正 a1 = [0.3 0.7 1.1]  形状 (3,)
+
+③ 原版 softmax 是否使用 axis 参数
+得分 = [[0.0, 1.098612], [0.0, 0.0]]  其中 L = ln(3)
+原版 axis=0 [[0.166667, 0.5], [0.166667, 0.166667]]
+  行和 [0.666667 0.333333]
+原版 axis=-1 [[0.166667, 0.5], [0.166667, 0.166667]]
+  行和 [0.666667 0.333333]
+
+② 修正③后，用相同得分比较按列与按行归一化
+按列 axis=0  [[0.5, 0.75], [0.5, 0.25]]
+  行和 [1.25 0.75]
+  列和 [1. 1.]
+按行 axis=-1 [[0.25, 0.75], [0.5, 0.5]]
+  行和 [1. 1.]
+
+单样本形状与轴的选择
+输入 [0.       1.098612]  形状 (2,) → (2,)
+  原版 [0.25 0.75]  修③后轴 0 [0.25 0.75]  修正 [0.25 0.75]
+输入 [[0.       1.098612]]  形状 (1, 2) → (1, 2)
+  原版 [[0.25 0.75]]  修③后轴 0 [[1. 1.]]  修正 [[0.25 0.75]]
+
+大数与非方阵测试
+输入 [1000, 1001]  形状 (2,)
+原版 [nan, nan]
+修正 [0.268941, 0.731059]
+修正后沿最后一轴求和 1.0
+输入 [[1000, 1000, 1000], [-1000, -1000, -1000]]  形状 (2, 3)
+原版 [[nan, nan, nan], [0.0, 0.0, 0.0]]
+修正 [[0.333333, 0.333333, 0.333333], [0.333333, 0.333333, 0.333333]]
+修正后沿最后一轴求和 [1. 1.]
+
+完整 forward 联测，L = ln(3)
+x = [[1, 0], [0, 0]]
+W1 = [[0.0, 1.098612], [0.0, 0.0]]
+b1 = [0.0, 0.0]
+W2 = [[0.0, 0.0], [0.0, 4.394449]]
+b2 = [0.0, -2.197225]
+原版 单独计算 [[0.5, 0.5], [0.5, 0.5]]
+原版 批量计算 [[0.25, 0.25], [0.25, 0.25]]
+  行和 [0.5 0.5]
+修正 单独计算 [[0.25, 0.75], [0.5, 0.5]]
+修正 批量计算 [[0.25, 0.75], [0.5, 0.5]]
+  行和 [1. 1.]
+
+验证通过。三处问题均已复现，修正后的单样本和批量结果与手算一致。
+exit code = 0
+
+.\.venv\Scripts\python.exe -B -X utf8 -m unittest discover -s tests -p test_hw01_forward.py -v
+test_forward_batch (test_hw01_forward.ForwardTests.test_forward_batch) ... ok
+test_forward_single (test_hw01_forward.ForwardTests.test_forward_single) ... ok
+test_large_logits_stay_finite (test_hw01_forward.ForwardTests.test_large_logits_stay_finite) ... ok
+test_non_square_logits_normalize_each_row (test_hw01_forward.ForwardTests.test_non_square_logits_normalize_each_row) ... ok
+test_rectangular_weights_accept_two_features (test_hw01_forward.ForwardTests.test_rectangular_weights_accept_two_features) ... ok
+test_softmax_columns (test_hw01_forward.ForwardTests.test_softmax_columns) ... ok
+test_softmax_rows (test_hw01_forward.ForwardTests.test_softmax_rows) ... ok
+test_softmax_single_preserves_shape (test_hw01_forward.ForwardTests.test_softmax_single_preserves_shape) ... ok
+test_square_weights_use_input_on_left (test_hw01_forward.ForwardTests.test_square_weights_use_input_on_left) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.004s
+
+OK
+exit code = 0
