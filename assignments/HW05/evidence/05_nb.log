@@ -1,0 +1,24 @@
+.\.venv\Scripts\python.exe -B -X utf8 -u assignments/HW05/code/lab.py lab5_train.py --model nb
+分组划分  results/split.json  seed=42  CPU × 1
+========================================================
+训练集 480，测试集 120，模型 nb
+
+训练准确率 0.9417  耗时 1.4s
+测试准确率 0.9750   宏平均 F1 0.9753
+
+              precision    recall  f1-score   support
+
+          科技     1.0000    1.0000    1.0000        24
+          财经     0.9565    0.9565    0.9565        23
+          体育     1.0000    1.0000    1.0000        24
+          娱乐     1.0000    0.9583    0.9787        24
+          社会     0.9231    0.9600    0.9412        25
+
+    accuracy                         0.9750       120
+   macro avg     0.9759    0.9750    0.9753       120
+weighted avg     0.9756    0.9750    0.9752       120
+
+最易混淆的类别对： [('财经', '社会', 1), ('娱乐', '社会', 1), ('社会', '财经', 1)]
+模型已保存：assignments\HW05\results\outputs\models\nb.pkl
+图已保存到 assignments\HW05\results\outputs\figures
+2026-12-20 16:42:51 +08:00    7.86 s    exit=0

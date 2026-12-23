@@ -1,0 +1,12 @@
+.\.venv\Scripts\python.exe -B -X utf8 -u -m unittest discover -s tests -p test_hw05_cli.py -v
+test_batch_keeps_order_and_matches_each_single_and_core_prediction (test_hw05_cli.TextLabCLI.test_batch_keeps_order_and_matches_each_single_and_core_prediction) ... ok
+test_blank_line_stops_after_valid_prefix (test_hw05_cli.TextLabCLI.test_blank_line_stops_after_valid_prefix) ... ok
+test_empty_input_fails_before_loading_model (test_hw05_cli.TextLabCLI.test_empty_input_fails_before_loading_model) ... ok
+test_help_includes_both_examples (test_hw05_cli.TextLabCLI.test_help_includes_both_examples) ... ok
+test_missing_model_reports_path (test_hw05_cli.TextLabCLI.test_missing_model_reports_path) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 9.894s
+
+OK
+2026-12-20 16:52:40 +08:00    11.24 s    exit=0

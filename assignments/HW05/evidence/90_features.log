@@ -1,0 +1,13 @@
+.\.venv\Scripts\python.exe -B -X utf8 -u assignments/HW05/code/features.py
+训练 480，测试 120，分组 seed=42，LinearSVC 参数一致
+Skip-gram   64 维   窗口 5   min_count=1   30 轮   workers=1
+训练词表 223   训练集重建 TF-IDF 词表及 IDF 一致
+训练 命中 3343/3343  空向量 0
+测试 命中 834/834  空向量 0
+宏 F1   TF-IDF 0.974967    Word2Vec 0.974967
+差值（Word2Vec 减 TF-IDF）  +0.000000
+错误条数 3 / 3
+行号  原标签  TF-IDF / Word2Vec    标题节选
+77 娱乐   科技 / 社会   行业协会启动调研,后续将持续跟进
+514 财经   社会 / 科技   某企业召开会议,引发讨论
+2026-12-20 16:50:37 +08:00    7.62 s    exit=0

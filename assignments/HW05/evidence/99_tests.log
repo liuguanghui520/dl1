@@ -1,0 +1,22 @@
+.\.venv\Scripts\python.exe -B -X utf8 -u -m unittest discover -s tests -p test_hw05*.py -v
+test_batch_keeps_order_and_matches_each_single_and_core_prediction (test_hw05_cli.TextLabCLI.test_batch_keeps_order_and_matches_each_single_and_core_prediction) ... ok
+test_blank_line_stops_after_valid_prefix (test_hw05_cli.TextLabCLI.test_blank_line_stops_after_valid_prefix) ... ok
+test_empty_input_fails_before_loading_model (test_hw05_cli.TextLabCLI.test_empty_input_fails_before_loading_model) ... ok
+test_help_includes_both_examples (test_hw05_cli.TextLabCLI.test_help_includes_both_examples) ... ok
+test_missing_model_reports_path (test_hw05_cli.TextLabCLI.test_missing_model_reports_path) ... ok
+test_empty_and_unknown_only_sentences_return_zero_vectors (test_hw05_features.FeatureTests.test_empty_and_unknown_only_sentences_return_zero_vectors) ... ok
+test_error_rows_preserve_both_wrong_labels_even_when_scores_tie (test_hw05_features.FeatureTests.test_error_rows_preserve_both_wrong_labels_even_when_scores_tie) ... ok
+test_mean_skips_unknown_tokens_and_counts_repeated_known_words (test_hw05_features.FeatureTests.test_mean_skips_unknown_tokens_and_counts_repeated_known_words) ... ok
+test_scores_use_the_same_test_rows_and_match_independent_counts (test_hw05_features.FeatureTests.test_scores_use_the_same_test_rows_and_match_independent_counts) ... ok
+test_training_vocabulary_explains_recorded_token_coverage (test_hw05_features.FeatureTests.test_training_vocabulary_explains_recorded_token_coverage) ... ok
+test_both_partitions_preserve_all_rows_and_class_counts (test_hw05_split.TextLabSplitTests.test_both_partitions_preserve_all_rows_and_class_counts) ... ok
+test_changed_corpus_or_manifest_is_rejected (test_hw05_split.TextLabSplitTests.test_changed_corpus_or_manifest_is_rejected) ... ok
+test_frozen_split_returns_disjoint_titles_in_recorded_order (test_hw05_split.TextLabSplitTests.test_frozen_split_returns_disjoint_titles_in_recorded_order) ... ok
+test_original_indices_and_overlap_match_teaching_split (test_hw05_split.TextLabSplitTests.test_original_indices_and_overlap_match_teaching_split) ... ok
+test_same_class_swaps_reconstruct_the_frozen_indices (test_hw05_split.TextLabSplitTests.test_same_class_swaps_reconstruct_the_frozen_indices) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 10.609s
+
+OK
+2026-12-20 16:55:53 +08:00    12.32 s    exit=0

@@ -1,0 +1,11 @@
+.\.venv\Scripts\python.exe -B -X utf8 -u assignments/HW05/code/dictionary.py
+补充句 新能源汽车采用国产芯片
+注册前
+accurate   新能源 / 汽车 / 采用 / 国产 / 芯片
+full       新能源 / 能源 / 汽车 / 采用 / 国产 / 芯片
+search     能源 / 新能源 / 汽车 / 采用 / 国产 / 芯片
+注册后
+accurate   新能源汽车 / 采用 / 国产芯片
+full       新能源 / 新能源汽车 / 能源 / 汽车 / 采用 / 国产 / 国产芯片 / 芯片
+search     能源 / 汽车 / 新能源 / 新能源汽车 / 采用 / 国产 / 芯片 / 国产芯片
+2026-12-20 16:39:49 +08:00    1.62 s    exit=0

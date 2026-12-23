@@ -1,0 +1,16 @@
+.\.venv\Scripts\python.exe -B -X utf8 -u assignments/HW05/code/lab.py lab1_corpus_stats.py
+Could not save font_manager cache [Errno 13] Permission denied: '<user-dir>/.matplotlib\\fontlist-v3.11.0.json.matplotlib-lock'
+========================================================
+语料统计
+文件      : 中文文本分析\中文文本分析\data\processed\news.jsonl
+总数      : 600
+训练/测试 : 480 / 120
+类别分布  : {'科技': 120, '财经': 115, '体育': 120, '娱乐': 121, '社会': 124}
+长度      : min=11 max=20 mean=16.0
+
+清洗示例：
+  原文: 【重磅】大模型发布！！ https://example.com  😀
+  清洗: 【重磅】大模型发布!!
+
+图已保存到 assignments\HW05\results\outputs\figures
+2026-12-20 16:37:56 +08:00    5.22 s    exit=0

@@ -1,0 +1,23 @@
+.\.venv\Scripts\python.exe -B -X utf8 -u assignments/HW05/code/inventory.py
+Python 3.11.18  CPU   单线程   hash seed=42
+numpy           2.4.6
+matplotlib      3.11.2
+jieba           0.42.1
+scikit-learn    1.9.1
+torch           2.15.0+cu132
+gensim          4.4.0
+assignments/HW05/results/outputs/models    bytes
+  cnn.pt                           216781
+  nb.pkl                           122756
+  svm.pkl                           83104
+assignments/HW05/results/outputs/figures    bytes
+  confusion_cnn.png                 32553
+  confusion_nb.png                  32576
+  confusion_svm.png                 32573
+  label_dist.png                    24585
+  length_dist.png                   21157
+  top_words.png                     31305
+  train_curve_cnn.png               45007
+  train_curve_nb.png                25809
+  train_curve_svm.png               25885
+2026-12-20 16:51:21 +08:00    0.88 s    exit=0

@@ -1,0 +1,2 @@
+# Only locally trained checkpoints. Rebuild from the saved row IDs.
+results/outputs/models/
