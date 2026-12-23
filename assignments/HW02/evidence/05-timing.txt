@@ -1,0 +1,22 @@
+Started 2026-12-20 16:04:42 +08:00
+Command: .\.venv\Scripts\python.exe -B -X utf8 -u assignments/HW02/code/gradient_timing.py
+Log: assignments/HW02/evidence/05-timing.txt
+Python 3.11.18 | NumPy 2.4.6 | CPU | Windows 10 AMD64
+time.time() | GetSystemTimeAsFileTime() | resolution=0.015625 s
+Synthetic batch | seed=2026 | x=(131072, 8) float64 | t=(131072,) int64
+Network 8 -> 8 -> 10 | tanh | mean softmax cross-entropy
+Parameters=162 | central difference h=0.0001 | one call per method
+BLAS: openblas 0.3.31.188.0 | threads=1
+numerical_gradient  elapsed=24.937106370926 s  (24937.106370926 ms)
+  start=1797753883.1123917102813720703125  end=1797753908.049498081207275390625
+network.gradient  elapsed=0.159475803375 s  (159.475803375 ms)
+  start=1797753908.049498081207275390625  end=1797753908.20897388458251953125
+Parameters unchanged after each call. Same read-only x and t.
+Max absolute gradient errors (tolerance=1e-07)
+  W1  7.853034e-11
+  b1  3.344797e-12
+  W2  3.640258e-12
+  b2  1.210083e-10
+Time ratio (numerical / backprop) = 156.369216x
+PASS
+Exit code: 0

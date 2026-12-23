@@ -1,0 +1,115 @@
+DL26-H02-E04-T01-R01  第四题 Affine 回归测试
+原题版本 13fc1e7。执行时 HEAD 为 b8f6dbb，第四题原文相同。
+Windows CPU / Python 3.11.18 / NumPy 2.4.6 / float64。固定输入，无随机抽样。
+两个版本运行同一测试文件，用手算值逐项精确比较。路径已脱敏。
+
+[修正前] 题给类原样放入 assignments/HW02/code/affine.py，仅在文件开头导入 NumPy。  2026-12-20 16:01:12 北京时间
+.\.venv\Scripts\python.exe -B -X utf8 -m unittest discover -s tests -p 'test_hw02_affine.py' -v
+test_distinct_dimensions_preserve_single_output_axis (test_hw02_affine.AffineTests.test_distinct_dimensions_preserve_single_output_axis) ... ERROR
+test_square_matrices_return_correct_values (test_hw02_affine.AffineTests.test_square_matrices_return_correct_values) ...
+  test_square_matrices_return_correct_values (test_hw02_affine.AffineTests.test_square_matrices_return_correct_values) (gradient='dx') ... FAIL
+  test_square_matrices_return_correct_values (test_hw02_affine.AffineTests.test_square_matrices_return_correct_values) (gradient='dW') ... FAIL
+  test_square_matrices_return_correct_values (test_hw02_affine.AffineTests.test_square_matrices_return_correct_values) (gradient='db') ... FAIL
+
+======================================================================
+ERROR: test_distinct_dimensions_preserve_single_output_axis (test_hw02_affine.AffineTests.test_distinct_dimensions_preserve_single_output_axis)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "tests\test_hw02_affine.py", line 36, in test_distinct_dimensions_preserve_single_output_axis
+    dx, dW, db = layer.backward(dout)
+                 ^^^^^^^^^^^^^^^^^^^^
+  File "assignments\HW02\code\affine.py", line 13, in backward
+    dx = np.dot(dout, self.W)            # ①
+         ^^^^^^^^^^^^^^^^^^^^
+ValueError: shapes (2,1) and (3,1) not aligned: 1 (dim 1) != 3 (dim 0)
+
+======================================================================
+FAIL: test_square_matrices_return_correct_values (test_hw02_affine.AffineTests.test_square_matrices_return_correct_values) (gradient='dx')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "tests\test_hw02_affine.py", line 22, in test_square_matrices_return_correct_values
+    np.testing.assert_array_equal(dx, [[7, 6], [0, -10]])
+  File ".venv\Lib\site-packages\numpy\testing\_private\utils.py", line 1121, in assert_array_equal
+    assert_array_compare(operator.__eq__, actual, desired, err_msg=err_msg,
+  File ".venv\Lib\site-packages\numpy\testing\_private\utils.py", line 983, in assert_array_compare
+    raise AssertionError(msg)
+AssertionError:
+Arrays are not equal
+
+Mismatched elements: 4 / 4 (100%)
+Mismatch at indices:
+ [0, 0]: -3.0 (ACTUAL), 7 (DESIRED)
+ [0, 1]: 11.0 (ACTUAL), 6 (DESIRED)
+ [1, 0]: 5.0 (ACTUAL), 0 (DESIRED)
+ [1, 1]: 5.0 (ACTUAL), -10 (DESIRED)
+Max absolute difference among violations: 15.
+Max relative difference among violations: 1.5
+ ACTUAL: array([[-3., 11.],
+       [ 5.,  5.]])
+ DESIRED: array([[  7,   6],
+       [  0, -10]])
+
+======================================================================
+FAIL: test_square_matrices_return_correct_values (test_hw02_affine.AffineTests.test_square_matrices_return_correct_values) (gradient='dW')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "tests\test_hw02_affine.py", line 24, in test_square_matrices_return_correct_values
+    np.testing.assert_array_equal(dW, [[10, -1], [14, 0]])
+  File ".venv\Lib\site-packages\numpy\testing\_private\utils.py", line 1121, in assert_array_equal
+    assert_array_compare(operator.__eq__, actual, desired, err_msg=err_msg,
+  File ".venv\Lib\site-packages\numpy\testing\_private\utils.py", line 983, in assert_array_compare
+    raise AssertionError(msg)
+AssertionError:
+Arrays are not equal
+
+Mismatched elements: 4 / 4 (100%)
+Mismatch at indices:
+ [0, 0]: 7.0 (ACTUAL), 10 (DESIRED)
+ [0, 1]: 0.0 (ACTUAL), -1 (DESIRED)
+ [1, 0]: 15.0 (ACTUAL), 14 (DESIRED)
+ [1, 1]: 2.0 (ACTUAL), 0 (DESIRED)
+Max absolute difference among violations: 3.
+Max relative difference among violations: 1.
+ ACTUAL: array([[ 7.,  0.],
+       [15.,  2.]])
+ DESIRED: array([[10, -1],
+       [14,  0]])
+
+======================================================================
+FAIL: test_square_matrices_return_correct_values (test_hw02_affine.AffineTests.test_square_matrices_return_correct_values) (gradient='db')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "tests\test_hw02_affine.py", line 26, in test_square_matrices_return_correct_values
+    np.testing.assert_array_equal(db, [4, 1])
+  File ".venv\Lib\site-packages\numpy\testing\_private\utils.py", line 1121, in assert_array_equal
+    assert_array_compare(operator.__eq__, actual, desired, err_msg=err_msg,
+  File ".venv\Lib\site-packages\numpy\testing\_private\utils.py", line 983, in assert_array_compare
+    raise AssertionError(msg)
+AssertionError:
+Arrays are not equal
+
+Mismatched elements: 2 / 2 (100%)
+Mismatch at indices:
+ [0]: 3.0 (ACTUAL), 4 (DESIRED)
+ [1]: 2.0 (ACTUAL), 1 (DESIRED)
+Max absolute difference among violations: 1.
+Max relative difference among violations: 1.
+ ACTUAL: array([3., 2.])
+ DESIRED: array([4, 1])
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.476s
+
+FAILED (failures=3, errors=1)
+退出码 1
+
+[修正后] 仅修正 backward 中两处转置和一次求和轴。  2026-12-20 16:01:22 北京时间
+.\.venv\Scripts\python.exe -B -X utf8 -m unittest discover -s tests -p 'test_hw02_affine.py' -v
+test_distinct_dimensions_preserve_single_output_axis (test_hw02_affine.AffineTests.test_distinct_dimensions_preserve_single_output_axis) ... ok
+test_square_matrices_return_correct_values (test_hw02_affine.AffineTests.test_square_matrices_return_correct_values) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.369s
+
+OK
+退出码 0

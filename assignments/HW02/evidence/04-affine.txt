@@ -1,0 +1,23 @@
+Started 2026-12-20 16:07:43 +08:00
+Command: .\.venv\Scripts\python.exe -B -X utf8 -m assignments.HW02.code.check_affine
+Log: assignments/HW02/evidence/04-affine.txt
+Original expressions, isolated   (N,D,H) = (2,3,4)
+  dx  ValueError   dot(2, 4) x (3, 4)
+  dW  ValueError   dot(2, 3) x (2, 4)
+  db  wrong shape  got (2,), expected (4,)
+Original expressions, isolated   (N,D,H) = (2,2,2)
+  dx  shape (2, 2) OK   first -3 -> 7 expected
+  dW  shape (2, 2) OK   first 7 -> 10 expected
+  db  shape (2,) OK   first 3 -> 4 expected
+Central differences   L = sum(Y * dout)   float64
+  step = 1e-05   atol = 1e-08   rtol = 0
+Corrected Affine   (N,D,H) = (2,3,4)
+  dx  shape (2, 3)  max_abs_error = 6.202763e-10  PASS
+  dW  shape (3, 4)  max_abs_error = 1.269655e-09  PASS
+  db  shape (4,)    max_abs_error = 3.174137e-10  PASS
+Corrected Affine   (N,D,H) = (2,2,2)
+  dx  shape (2, 2)  max_abs_error = 3.552714e-10  PASS
+  dW  shape (2, 2)  max_abs_error = 3.174137e-10  PASS
+  db  shape (2,)    max_abs_error = 1.514313e-10  PASS
+All assertions passed.
+Exit code: 0

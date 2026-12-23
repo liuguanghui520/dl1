@@ -1,0 +1,17 @@
+test_distinct_dimensions_preserve_single_output_axis (test_hw02_affine.AffineTests.test_distinct_dimensions_preserve_single_output_axis) ... ok
+test_square_matrices_return_correct_values (test_hw02_affine.AffineTests.test_square_matrices_return_correct_values) ... ok
+test_both_cases_pass_the_full_check (test_hw02_check_affine.AffineCheckTests.test_both_cases_pass_the_full_check) ... ok
+test_central_differences_recover_hand_calculated_gradients (test_hw02_check_affine.AffineCheckTests.test_central_differences_recover_hand_calculated_gradients) ... ok
+test_distinct_dimensions_expose_all_three_faults (test_hw02_check_affine.AffineCheckTests.test_distinct_dimensions_expose_all_three_faults) ... ok
+test_one_wrong_last_entry_in_any_gradient_fails_validation (test_hw02_check_affine.AffineCheckTests.test_one_wrong_last_entry_in_any_gradient_fails_validation) ... ok
+test_square_inputs_hide_wrong_values_behind_correct_shapes (test_hw02_check_affine.AffineCheckTests.test_square_inputs_hide_wrong_values_behind_correct_shapes) ... ok
+test_each_method_runs_once_on_same_batch_and_reports_ratio (test_hw02_gradient_timing.GradientTests.test_each_method_runs_once_on_same_batch_and_reports_ratio) ... ok
+test_gradients_match_for_every_weight_and_bias (test_hw02_gradient_timing.GradientTests.test_gradients_match_for_every_weight_and_bias) ... ok
+test_loss_uses_stable_mean_cross_entropy (test_hw02_gradient_timing.GradientTests.test_loss_uses_stable_mean_cross_entropy) ... ok
+test_nonpositive_duration_produces_no_ratio (test_hw02_gradient_timing.GradientTests.test_nonpositive_duration_produces_no_ratio) ... ok
+test_restores_parameter_if_loss_raises (test_hw02_gradient_timing.GradientTests.test_restores_parameter_if_loss_raises) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.265s
+
+OK
