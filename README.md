@@ -1,15 +1,17 @@
 # dl1
 
-东北大学 2026 年深度学习课程的六次作业。打开[进度表](docs/coordination/PROGRESS.md)查看当前阶段和未决事项，按下表进入原题或对应的任务清单。
+东北大学 2026 年深度学习课程的六次作业。下表可下载各次作业的公开报告和空白模板，或查看原题、任务清单与实验工程。
+
+第 1 至 5 次作业已完成分项核验。第 6 次已完成离线评测，两项外部大模型对照尚未实测，附件核验部分完成。详见[进度表](docs/coordination/PROGRESS.md)及[版本记录](docs/coordination/VERSIONS.md)。
 
 | 作业 | 题目 | 计划与验收 | 实验工程 | Word 报告 |
 | --- | --- | --- | --- | --- |
-| HW01 | [神经网络基础](2026-东北大学-深度学习-第1次作业.md) | [第 1 次清单](assignments/HW01/STATUS.md) | 手推、代码纠错与 MNIST 对照 | [模板](assignments/HW01/report/template/HW01.dotx) · [填写版](assignments/HW01/report/template/HW01.docx) |
-| HW02 | [神经网络的学习与正反向传播](2026-东北大学-深度学习-第2次作业.md) | [第 2 次清单](assignments/HW02/STATUS.md) | 手推、Affine 层纠错与梯度计时 | [模板](assignments/HW02/report/template/HW02.dotx) · [填写版](assignments/HW02/report/template/HW02.docx) |
-| HW03 | [CIFAR-10 图像分类](2026-东北大学-深度学习-第3次作业.md) | [第 3 次清单](assignments/HW03/STATUS.md) | [实验指导书](图像分类/图像分类/docs/实验指导书.md) | [模板](assignments/HW03/report/template/HW03.dotx) · [填写版](assignments/HW03/report/template/HW03.docx) |
-| HW04 | [YOLO 目标检测](2026-东北大学-深度学习-第4次作业.md) | [第 4 次清单](assignments/HW04/STATUS.md) | [实验指导书](YOLO训练平台/YOLO训练平台/docs/实验指导书.md) | [模板](assignments/HW04/report/template/HW04.dotx) · [填写版](assignments/HW04/report/template/HW04.docx) |
-| HW05 | [中文文本分析](2026-东北大学-深度学习-第5次作业.md) | [第 5 次清单](assignments/HW05/STATUS.md) | [实验指导书](中文文本分析/中文文本分析/docs/实验指导书.md) | [模板](assignments/HW05/report/template/HW05.dotx) · [填写版](assignments/HW05/report/template/HW05.docx) |
-| HW06 | [RAG 检索增强生成](2026-东北大学-深度学习-第6次作业.md) | [第 6 次清单](assignments/HW06/STATUS.md) | [实验说明](RAG/RAG/实验说明.md) | [模板](assignments/HW06/report/template/HW06.dotx) · [填写版](assignments/HW06/report/template/HW06.docx) |
+| HW01 | [神经网络基础](2026-东北大学-深度学习-第1次作业.md) | [第 1 次清单](assignments/HW01/STATUS.md) | 手推、代码纠错与 MNIST 对照 | **[公开报告](assignments/HW01/report/HW01.docx)** · [模板](assignments/HW01/report/template/HW01.dotx) · [填写版](assignments/HW01/report/template/HW01.docx) |
+| HW02 | [神经网络的学习与正反向传播](2026-东北大学-深度学习-第2次作业.md) | [第 2 次清单](assignments/HW02/STATUS.md) | 手推、Affine 层纠错与梯度计时 | **[公开报告](assignments/HW02/report/HW02.docx)** · [模板](assignments/HW02/report/template/HW02.dotx) · [填写版](assignments/HW02/report/template/HW02.docx) |
+| HW03 | [CIFAR-10 图像分类](2026-东北大学-深度学习-第3次作业.md) | [第 3 次清单](assignments/HW03/STATUS.md) | [实验指导书](图像分类/图像分类/docs/实验指导书.md) | **[公开报告](assignments/HW03/report/HW03-CIFAR10.docx)** · [模板](assignments/HW03/report/template/HW03.dotx) · [填写版](assignments/HW03/report/template/HW03.docx) |
+| HW04 | [YOLO 目标检测](2026-东北大学-深度学习-第4次作业.md) | [第 4 次清单](assignments/HW04/STATUS.md) | [实验指导书](YOLO训练平台/YOLO训练平台/docs/实验指导书.md) | **[公开报告](assignments/HW04/report/HW04-目标检测实验报告.docx)** · [模板](assignments/HW04/report/template/HW04.dotx) · [填写版](assignments/HW04/report/template/HW04.docx) |
+| HW05 | [中文文本分析](2026-东北大学-深度学习-第5次作业.md) | [第 5 次清单](assignments/HW05/STATUS.md) | [实验指导书](中文文本分析/中文文本分析/docs/实验指导书.md) | **[公开报告](assignments/HW05/report/HW05.docx)** · [模板](assignments/HW05/report/template/HW05.dotx) · [填写版](assignments/HW05/report/template/HW05.docx) |
+| HW06 | [RAG 检索增强生成](2026-东北大学-深度学习-第6次作业.md) | [第 6 次清单](assignments/HW06/STATUS.md) | [实验说明](RAG/RAG/实验说明.md) | **[公开报告](assignments/HW06/report/HW06.docx)** · [模板](assignments/HW06/report/template/HW06.dotx) · [填写版](assignments/HW06/report/template/HW06.docx) |
 
 双击 `.dotx` 新建报告，或复制 `.docx` 后填写。两版均已设置小四宋体、英文和数字 Times New Roman，以及独立的主标题和三级标题。[查看样式及填写说明](docs/coordination/STANDARDS.md#word-报告模板)。
 

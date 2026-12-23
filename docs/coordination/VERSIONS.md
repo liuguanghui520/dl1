@@ -4,6 +4,7 @@
 
 | 标签 | 输入提交 | 保存范围 | 核验入口 |
 | --- | --- | --- | --- |
+| `DL26-PROJECT-M011` | [`613225b`](https://github.com/liuguanghui520/dl1/commit/613225be154baceb00521ffbe8a8407604709c63) | 归档[六份公开报告、代码和实验记录](#六次作业阶段备份) | [阶段文件](https://github.com/liuguanghui520/dl1/tree/DL26-PROJECT-M011) · [相对输入的变更](https://github.com/liuguanghui520/dl1/compare/DL26-PROJECT-M010...DL26-PROJECT-M011) |
 | `DL26-PROJECT-M010` | [`467e229`](https://github.com/liuguanghui520/dl1/commit/467e2296905c2d3437feec697d07cd48c14af4c5) | 保存第 5 次语料划分和第 6 次文档解析的[首批实测结果](#首批实测结果) | [阶段文件](https://github.com/liuguanghui520/dl1/tree/DL26-PROJECT-M010) · [相对输入的变更](https://github.com/liuguanghui520/dl1/compare/DL26-PROJECT-M009...DL26-PROJECT-M010) |
 | `DL26-PROJECT-M009` | [`b8f6dbb`](https://github.com/liuguanghui520/dl1/commit/b8f6dbb6227a48ae6eeff0e917d5059d257732b4) | 启动第 5、6 次作业，登记本地实验安排与待确认的外部调用 | [阶段文件](https://github.com/liuguanghui520/dl1/tree/DL26-PROJECT-M009) · [相对输入的变更](https://github.com/liuguanghui520/dl1/compare/DL26-PROJECT-M008...DL26-PROJECT-M009) |
 | `DL26-PROJECT-M008` | [`13fc1e7`](https://github.com/liuguanghui520/dl1/commit/13fc1e7eee3d33f978f782fef289c5624ee5106b) | 登记第 3、4 次作业开工与取证指令，同步 P04 看板状态 | [阶段文件](https://github.com/liuguanghui520/dl1/tree/DL26-PROJECT-M008) · [相对输入的变更](https://github.com/liuguanghui520/dl1/compare/DL26-PROJECT-M007...DL26-PROJECT-M008) |
@@ -18,12 +19,27 @@
 用唯一标签定位保存版本。标签指向的完整提交 SHA 在提交生成后由 Git 解析，另存于本机核验记录。即使后续 `main` 前进，仍可按以下命令还原该里程碑的版本信息。
 
 ```powershell
-git rev-parse 'DL26-PROJECT-M010^{commit}'
-git show --stat --oneline DL26-PROJECT-M010
-git ls-remote origin refs/tags/DL26-PROJECT-M010 'refs/tags/DL26-PROJECT-M010^{}'
+git rev-parse 'DL26-PROJECT-M011^{commit}'
+git show --stat --oneline DL26-PROJECT-M011
+git ls-remote origin refs/tags/DL26-PROJECT-M011 'refs/tags/DL26-PROJECT-M011^{}'
 ```
 
 带注释标签的第一项是标签对象，末尾带 `^{}` 的一项才是目标提交。
+
+## 六次作业阶段备份
+
+2026-12-23（北京时间），从 M010 起分六次提交，各自标记版本。M011 汇总全部作业，保留公开报告、源代码、测试、任务记录、运行截图与结果。具名文件、配置凭据、原始数据副本和训练权重不随本次备份上传。
+
+| 报告 | 作业版本 | 范围 |
+| --- | --- | --- |
+| [HW01 神经网络基础](../../assignments/HW01/report/HW01.docx) | [`DL26-H01-M001`](https://github.com/liuguanghui520/dl1/tree/DL26-H01-M001/assignments/HW01) | 精简版报告、前向推导、纠错及激活函数对照 |
+| [HW02 损失函数、梯度与反向传播](../../assignments/HW02/report/HW02.docx) | [`DL26-H02-M001`](https://github.com/liuguanghui520/dl1/tree/DL26-H02-M001/assignments/HW02) | 四道必做题和梯度计时加分题 |
+| [HW03 CIFAR-10 图像分类](../../assignments/HW03/report/HW03-CIFAR10.docx) | [`DL26-H03-M001`](https://github.com/liuguanghui520/dl1/tree/DL26-H03-M001/assignments/HW03) | 六个实验、数据增强对照和 Grad-CAM |
+| [HW04 YOLO 目标检测](../../assignments/HW04/report/HW04-目标检测实验报告.docx) | [`DL26-H04-M001`](https://github.com/liuguanghui520/dl1/tree/DL26-H04-M001/assignments/HW04) | 标注质检、训练评估、推理与两项拓展 |
+| [HW05 中文文本分析](../../assignments/HW05/report/HW05.docx) | [`DL26-H05-M001`](https://github.com/liuguanghui520/dl1/tree/DL26-H05-M001/assignments/HW05) | 语料查重、三模型对比、命令行工具和词向量对照 |
+| [HW06 RAG 离线评测](../../assignments/HW06/report/HW06.docx) | [`DL26-H06-M001`](https://github.com/liuguanghui520/dl1/tree/DL26-H06-M001/assignments/HW06) | 离线评测、独立实现、回归测试及混合检索 |
+
+第 6 次作业的 E07-T03、E08-T02 缺外部大模型实测记录，E99-T02 仅完成离线部分的附件核验。各标签为阶段备份，课程提交另行办理。
 
 ## 首批实测结果
 
