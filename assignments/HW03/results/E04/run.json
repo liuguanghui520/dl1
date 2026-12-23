@@ -1,0 +1,56 @@
+{
+  "case": "E04",
+  "started": "2026-12-20T15:54:30.429226+08:00",
+  "python": "3.11.18",
+  "torch": "2.15.0+cu132",
+  "torchvision": "0.29.2+cu132",
+  "numpy": "2.4.6",
+  "device": "cpu",
+  "threads": 6,
+  "seed": 2026,
+  "command": [
+    "labs/lab4_train_resnet18.py",
+    "--epochs",
+    "2"
+  ],
+  "epochs_s": [
+    63.34690920000139,
+    42.5620404999936
+  ],
+  "order_sha256": [
+    "c0e9de32480b09af44720da9aa4767eec2e42a4ee0111a4ecc1c38514517087c",
+    "a0c9861e9a3643551ea5698c9c2ca725b0db1c71d15be7a4e4dc9f9e611dc913"
+  ],
+  "train_sha256": "d6f70fd418d37c4e069a2bbc45e6ac7cf8429dcd7c23a6ad4210548299ab4173",
+  "test_sha256": "72f1408f862cbdf03889d967caeb35f9b7de3d8490dbf6d3ac7ebfc5c4467ae3",
+  "initial_sha256": "584355d4bb1008f07a9adca195bd6ef29ea25f753b0ceb9abfb7e4dda4820bd2",
+  "history": [
+    {
+      "epoch": 1,
+      "train_acc": 0.2245,
+      "train_loss": 2.152274659156799,
+      "test_acc": 0.24875,
+      "test_loss": 2.278599195480347
+    },
+    {
+      "epoch": 2,
+      "train_acc": 0.351,
+      "train_loss": 1.721734182357788,
+      "test_acc": 0.29625,
+      "test_loss": 1.8379278469085694
+    }
+  ],
+  "parameter_count": 11173962,
+  "config": {
+    "model_name": "resnet18",
+    "epochs": 2,
+    "batch_size": 64,
+    "lr": 0.001,
+    "train_size": 2000,
+    "test_size": 800,
+    "use_augment": false
+  },
+  "weight_sha256": "69f9b4813fc161cf9e6e11c5a1c6f0592a45992497a8c479d207586d3035b260",
+  "exit_code": 0,
+  "elapsed_s": 108.36654859999544
+}

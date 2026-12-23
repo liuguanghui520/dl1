@@ -1,0 +1,18 @@
+{
+  "case": "E02",
+  "started": "2026-12-20T15:53:19.513762+08:00",
+  "python": "3.11.18",
+  "torch": "2.15.0+cu132",
+  "torchvision": "0.29.2+cu132",
+  "numpy": "2.4.6",
+  "device": "cpu",
+  "threads": 6,
+  "seed": 2026,
+  "command": [
+    "labs/lab2_augment.py",
+    "--index",
+    "7"
+  ],
+  "exit_code": 0,
+  "elapsed_s": 1.4480014000000665
+}

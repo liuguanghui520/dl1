@@ -1,0 +1,15 @@
+python code/run_lab.py E04
+执行 labs/lab4_train_resnet18.py --epochs 2
+CPU  |  seed=2026  |  outputs/ → results/E04/
+设备: cpu | 模型: resnet18 | 增强: False
+训练子集 2000 张, 测试子集 800 张, batch=64
+可训练参数: 11,173,962
+epoch 1/2: 训练 acc 0.225 loss 2.152 | 测试 acc 0.249 loss 2.279
+epoch 2/2: 训练 acc 0.351 loss 1.722 | 测试 acc 0.296 loss 1.838
+权重已保存: private\E04\models\resnet18.pt
+训练结束, 最佳测试准确率 0.2963, 耗时 105.9s
+各轮训练与测试耗时 (s): 63.35 42.56
+已保存学习曲线: 训练曲线_resnet18.png
+权重: private\E04\models\resnet18.pt
+最佳测试准确率: 0.2963
+退出码 0  |  耗时 108.37 s

@@ -1,0 +1,38 @@
+{
+  "case": "E06",
+  "started": "2026-12-20T15:57:41.575056+08:00",
+  "python": "3.11.18",
+  "torch": "2.15.0+cu132",
+  "torchvision": "0.29.2+cu132",
+  "numpy": "2.4.6",
+  "device": "cpu",
+  "threads": 6,
+  "seed": 2026,
+  "command": [
+    "labs/lab6_predict.py",
+    "--model",
+    "resnet18",
+    "--index",
+    "123"
+  ],
+  "weight_sha256": "69f9b4813fc161cf9e6e11c5a1c6f0592a45992497a8c479d207586d3035b260",
+  "scores": [
+    {
+      "class_name": "deer",
+      "class_idx": 4,
+      "prob": 0.3447437286376953
+    },
+    {
+      "class_name": "dog",
+      "class_idx": 5,
+      "prob": 0.24102626740932465
+    },
+    {
+      "class_name": "frog",
+      "class_idx": 6,
+      "prob": 0.16018347442150116
+    }
+  ],
+  "exit_code": 0,
+  "elapsed_s": 1.1594464999943739
+}

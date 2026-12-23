@@ -1,0 +1,20 @@
+python code/run_lab.py E01
+执行 labs/lab1_dataset_vis.py
+CPU  |  seed=2026  |  outputs/ → results/E01/
+========================================================
+训练集 50000 张, 测试集 10000 张, 共 10 类
+每张图 32×32×3
+各类别训练样本数:
+  airplane   5000
+  automobile 5000
+  bird       5000
+  cat        5000
+  deer       5000
+  dog        5000
+  frog       5000
+  horse      5000
+  ship       5000
+  truck      5000
+
+已保存 数据分布.png、样本网格.png 到 outputs/
+退出码 0  |  耗时 2.52 s

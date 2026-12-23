@@ -1,0 +1,10 @@
+python code/run_lab.py E02
+执行 labs/lab2_augment.py --index 7
+CPU  |  seed=2026  |  outputs/ → results/E02/
+========================================================
+数据增强: 在不改变语义的前提下制造更多训练样本
+样本下标 7, 原始类别: horse
+注意: transform 输入必须是 PIL Image 或 Tensor, 不能直接喂 ndarray
+已保存 数据增强.png 到 outputs/
+提示: 翻转会改变左右语义(如方向敏感任务), 需慎用。
+退出码 0  |  耗时 1.45 s

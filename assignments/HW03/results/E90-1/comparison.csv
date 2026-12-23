@@ -1,0 +1,4 @@
+epoch,base_train_pct,base_test_pct,aug_train_pct,aug_test_pct,test_difference_pp
+1,28.0333,34.1,23.2333,30.1,-4.0
+2,39.7667,45.0,32.2167,38.1,-6.9
+3,45.8333,47.5,35.4333,41.1,-6.4

@@ -1,0 +1,20 @@
+python code/run_lab.py E05
+执行 labs/lab5_evaluate.py --model resnet18 --test-size 800
+CPU  |  seed=2026  |  outputs/ → results/E05/
+权重: private/E04/models/resnet18.pt
+测试样本数: 800   预测正确: 237
+测试准确率: 0.2963
+每一类召回率:
+  airplane   0.139
+  automobile 0.378
+  bird       0.100
+  cat        0.321
+  deer       0.337
+  dog        0.397
+  frog       0.244
+  horse      0.139
+  ship       0.575
+  truck      0.291
+
+已保存 混淆矩阵.png 到 outputs/
+退出码 0  |  耗时 6.75 s

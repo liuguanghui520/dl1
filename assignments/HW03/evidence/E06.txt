@@ -1,0 +1,14 @@
+python code/run_lab.py E06
+执行 labs/lab6_predict.py --model resnet18 --index 123
+CPU  |  seed=2026  |  outputs/ → results/E06/
+权重: private/E04/models/resnet18.pt
+测试集第 123 张, 真实类别: bird
+  deer       0.345
+  dog        0.241
+  frog       0.160
+Top-3 预测:
+  deer       0.345
+  dog        0.241
+  frog       0.160
+判定: 错误
+退出码 0  |  耗时 1.16 s
